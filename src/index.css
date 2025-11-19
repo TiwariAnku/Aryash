@@ -1,13 +1,354 @@
-body {
+/* -----------------------------------
+    TAILWIND IMPORTS
+------------------------------------ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------
+    GLOBAL DEFAULTS
+------------------------------------ */
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background: #0f172a; /* Slate dark */
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.page {
+  width: 100%;
+}
+
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: auto;
+  padding-bottom: 80px;
+}
+
+/* -----------------------------------
+    SCROLLBAR
+------------------------------------ */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+/* -----------------------------------
+   HERO SECTION
+------------------------------------ */
+.hero-section {
+  height: 70vh;
+  background: linear-gradient(130deg, #2563eb, #1e3a8a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url("https://i.imgur.com/waxVImv.png");
+  opacity: 0.09;
+  animation: floatBackground 25s linear infinite;
+}
+
+@keyframes floatBackground {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-260px);
+  }
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  color: #fbbf24;
+}
+
+.hero-subtitle {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.cta-button {
+  margin-top: 25px;
+  padding: 14px 32px;
+  background: #fbbf24;
+  color: #000;
+  font-weight: 600;
+  border-radius: 40px;
+  transition: 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  background: #fcd34d;
+}
+
+/* -----------------------------------
+    CARD DESIGN
+------------------------------------ */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+  margin-top: 30px;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -----------------------------------
+    INTRO CARD
+------------------------------------ */
+.features-grid {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+/* -----------------------------------
+    PROGRESS BAR
+------------------------------------ */
+.progress {
+  margin-top: 20px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #3b82f6);
+  transition: width 0.3s ease;
+}
+
+/* -----------------------------------
+    QUIZ BLOCK
+------------------------------------ */
+.quiz h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.question {
+  font-size: 1.15rem;
+  margin: 15px 0 25px;
+}
+
+.options-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.option {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  text-align: left;
+  transition: 0.25s;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.option.active {
+  background: rgba(59, 130, 246, 0.25);
+  border-color: #3b82f6;
+}
+
+/* NAVIGATION */
+.nav-row {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-btn {
+  padding: 10px 22px;
+  background: #475569;
+  border: none;
+  border-radius: 8px;
+  transition: 0.25s;
+}
+
+.nav-btn:hover {
+  background: #64748b;
+}
+
+.nav-btn.primary {
+  background: #3b82f6;
+}
+
+.nav-btn.primary:hover {
+  background: #2563eb;
+}
+
+/* -----------------------------------
+    RESULT PAGE
+------------------------------------ */
+.result-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stream-desc {
+  opacity: 0.9;
+  margin: 12px 0 18px;
+  font-size: 1.1rem;
+}
+
+.score-box {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.score-item {
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+.retake-btn {
+  margin-top: 25px;
+  width: 100%;
+  background: #3b82f6;
+  padding: 14px;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+.retake-btn:hover {
+  background: #2563eb;
+}
+
+.share-btn {
+  margin-top: 12px;
+  width: 100%;
+  background: #10b981;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.share-btn:hover {
+  background: #059669;
+}
+
+/* -----------------------------------
+    CAREER OPPORTUNITIES SECTION
+------------------------------------ */
+.career-opportunity-810 {
+  background: #ffffff;
+  color: #0f172a;
+  padding: 40px;
+  border-radius: 20px;
+  margin: 50px 0;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.opp810-sub {
+  margin-top: 6px;
+  color: #475569;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.opp810-grid {
+  margin-top: 30px;
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.opp810-box {
+  background: #f1f5f9;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  transition: 0.3s;
+}
+
+.opp810-box:hover {
+  transform: translateY(-3px);
+  background: #e2e8f0;
+}
+
+/* -----------------------------------
+    WHATSAPP FLOAT BUTTON
+------------------------------------ */
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: #25d366;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
+  transition: 0.3s ease;
+  z-index: 999;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background: #1ebe5d;
+}
+
+/* -----------------------------------
+    RESPONSIVE
+------------------------------------ */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .hero-section {
+    height: 55vh;
+  }
 }
