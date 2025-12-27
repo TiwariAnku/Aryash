@@ -1,0 +1,2497 @@
+{
+  "Software Engineer": {
+    "summary": "Designs, builds, tests, and maintains software applications and systems.",
+    "responsibilities": ["Write and review code","Design system architecture","Fix bugs and optimize","Collaborate with cross-functional teams"],
+    "dayInLife": ["Standups","Coding features","Code reviews","Debugging","Deployments"],
+    "technicalSkills": ["Data Structures","Algorithms","JavaScript","Python","APIs"],
+    "softSkills": ["Problem solving","Communication","Attention to detail"],
+    "tools": ["VS Code","Git","Docker","Jenkins","Postman"],
+    "education": "BSc/BE in CS or related; bootcamps acceptable",
+    "salary": {"entry":"₹3-6 LPA","mid":"₹6-18 LPA","senior":"₹18-40 LPA","india":"₹3-40 LPA","global":"$60k-$180k"},
+    "careerGrowth":"High; can progress to senior/lead/engineering manager or architect",
+    "industryDemand":"Very High",
+    "difficulty":"Moderate to High",
+    "futureTrends":["Cloud-native apps","Microservices","AI-assisted coding"],
+    "jobTitles":["Junior Developer","Frontend Engineer","Backend Engineer","Staff Engineer"],
+    "bestFor":["Logical thinkers","People who enjoy building products"],
+    "roadmap":{"step1":"Learn programming fundamentals (Python/JS)","step2":"Build projects & learn DSA","step3":"Learn web/backend frameworks","step4":"Contribute OSS & prepare interviews"}
+  },
+
+  "Data Scientist": {
+    "summary": "Analyzes data, builds predictive models, and provides insights to support decisions.",
+    "responsibilities":["Data cleaning & exploration","Feature engineering","Train ML models","Communicate insights"],
+    "dayInLife":["Data exploration","Modeling","Validation","Reporting","Collaboration with stakeholders"],
+    "technicalSkills":["Python/R","Statistics","Machine Learning","SQL"],
+    "softSkills":["Analytical thinking","Storytelling with data","Curiosity"],
+    "tools":["Pandas","scikit-learn","Jupyter","TensorFlow","Tableau"],
+    "education":"BSc/MSc in CS, Stats, Math or Data Science",
+    "salary":{"entry":"₹5-8 LPA","mid":"₹8-20 LPA","senior":"₹20-45 LPA","india":"₹5-45 LPA","global":"$80k-$180k"},
+    "careerGrowth":"Very high; pathways into ML engineer, research, analytics leadership",
+    "industryDemand":"High",
+    "difficulty":"High",
+    "futureTrends":["AutoML","MLOps","Responsible AI"],
+    "jobTitles":["Data Analyst","Data Scientist","ML Engineer","Researcher"],
+    "bestFor":["Math lovers","Statistical thinkers","Curious problem-solvers"],
+    "roadmap":{"step1":"Master Python and statistics","step2":"Learn ML algorithms & projects","step3":"Work on real datasets and portfolios","step4":"Learn deployment & MLOps basics"}
+  },
+
+  "AI/ML Engineer": {
+    "summary":"Implements and deploys machine learning models into production systems.",
+    "responsibilities":["Model development","Model deployment","Optimize inference","Integrate ML into products"],
+    "dayInLife":["Prototype models","Run experiments","Optimize pipelines","Deploy/update models"],
+    "technicalSkills":["Deep Learning","ML frameworks","Model optimization","APIs"],
+    "softSkills":["Research mindset","Collaboration","Problem solving"],
+    "tools":["TensorFlow","PyTorch","Docker","Kubernetes","MLflow"],
+    "education":"BS/MS in CS, AI, or related; strong portfolio required",
+    "salary":{"entry":"₹6-10 LPA","mid":"₹12-30 LPA","senior":"₹30-70 LPA","india":"₹6-70 LPA","global":"$90k-$200k"},
+    "careerGrowth":"High; specialist roles, lead ML engineer, research scientist",
+    "industryDemand":"High and growing",
+    "difficulty":"High",
+    "futureTrends":["Edge AI","Efficient models","Responsible AI"],
+    "jobTitles":["ML Engineer","AI Engineer","Research Engineer"],
+    "bestFor":["Strong programmers","Those comfortable with math and research"],
+    "roadmap":{"step1":"Strong foundation in ML & DL","step2":"Implement models and learn frameworks","step3":"Learn deployment & MLOps","step4":"Specialize (NLP/CV/Robotics)"}
+  },
+
+  "Cybersecurity Analyst": {
+    "summary":"Protects systems and networks by identifying and responding to security threats.",
+    "responsibilities":["Monitor security alerts","Incident response","Vulnerability assessments","Implement security controls"],
+    "dayInLife":["Review alerts","Patch management","Threat hunting","Security reviews"],
+    "technicalSkills":["Networking","Linux","SIEM","Pen-testing basics"],
+    "softSkills":["Attention to detail","Analytical mindset","Communication"],
+    "tools":["Wireshark","Splunk","Metasploit","Nmap","OSSEC"],
+    "education":"Degree in CS/IT; certifications (CEH, CompTIA Security+) helpful",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹3-35 LPA","global":"$60k-$150k"},
+    "careerGrowth":"Good; can advance to security architect, CISO roles",
+    "industryDemand":"High",
+    "difficulty":"High",
+    "futureTrends":["Cloud security","Zero trust","Automation & SOAR"],
+    "jobTitles":["Security Analyst","SOC Analyst","Incident Responder"],
+    "bestFor":["Curious defenders","Those who enjoy problem-solving under pressure"],
+    "roadmap":{"step1":"Learn networking and OS basics","step2":"Explore security tools & labs","step3":"Gain certifications & hands-on experience","step4":"Specialize in cloud/forensics/infra"}
+  },
+
+  "Cloud Engineer": {
+    "summary":"Designs, manages, and optimizes cloud infrastructure and services.",
+    "responsibilities":["Deploy cloud infra","Manage costs","Ensure reliability","Automate operations"],
+    "dayInLife":["Provisioning","Monitoring","Cost optimization","Automation scripts"],
+    "technicalSkills":["AWS/Azure/GCP","IaC (Terraform)","Linux","Networking"],
+    "softSkills":["Documentation","Collaboration","Problem solving"],
+    "tools":["AWS","Terraform","Kubernetes","Ansible","CloudWatch"],
+    "education":"IT/CS degree or cloud certifications (AWS/Azure/GCP)",
+    "salary":{"entry":"₹4-8 LPA","mid":"₹8-22 LPA","senior":"₹22-50 LPA","india":"₹4-50 LPA","global":"$80k-$160k"},
+    "careerGrowth":"High; roles in cloud architecture and SRE",
+    "industryDemand":"Very High",
+    "difficulty":"Moderate to High",
+    "futureTrends":["Serverless","Multi-cloud","Cloud-native patterns"],
+    "jobTitles":["Cloud Engineer","Site Reliability Engineer","Cloud Architect"],
+    "bestFor":["System thinkers","Engineers passionate about ops and automation"],
+    "roadmap":{"step1":"Learn basic Linux & networking","step2":"Get cloud fundamentals (AWS/Azure/GCP)","step3":"Learn IaC & containers","step4":"Build real infra & certifications"}
+  },
+
+  "DevOps Engineer": {
+    "summary":"Bridges development and operations to automate delivery pipelines and reliability.",
+    "responsibilities":["CI/CD setup","Infrastructure automation","Monitoring","Collaboration with dev teams"],
+    "dayInLife":["Pipeline maintenance","Automation scripting","Incident triage","Build deployments"],
+    "technicalSkills":["CI/CD","Scripting","Containers","Monitoring"],
+    "softSkills":["Collaboration","Process thinking","Communication"],
+    "tools":["Jenkins","GitHub Actions","Docker","Kubernetes","Prometheus"],
+    "education":"CS/IT degree; practical knowledge matters most",
+    "salary":{"entry":"₹4-8 LPA","mid":"₹8-20 LPA","senior":"₹20-45 LPA","india":"₹4-45 LPA","global":"$80k-$150k"},
+    "careerGrowth":"High; can move into SRE or platform engineering",
+    "industryDemand":"High",
+    "difficulty":"Moderate to High",
+    "futureTrends":["GitOps","Platform engineering","Auto-scaling"],
+    "jobTitles":["DevOps Engineer","Platform Engineer","SRE"],
+    "bestFor":["Automation lovers","Engineers who like tooling & pipelines"],
+    "roadmap":{"step1":"Learn Linux, scripting, Git","step2":"Understand CI/CD and containers","step3":"Practice infra automation","step4":"Work on monitoring & reliability"}
+  },
+
+  "Full Stack Developer": {
+    "summary":"Builds both frontend and backend parts of web applications end-to-end.",
+    "responsibilities":["Implement UI","Develop APIs","Integrate databases","Optimize performance"],
+    "dayInLife":["Work on frontend features","Build backend endpoints","Fix cross-stack bugs","Deploy updates"],
+    "technicalSkills":["HTML/CSS/JS","Node/Express or Django","Databases","REST/GraphQL"],
+    "softSkills":["Time management","Communication","Adaptability"],
+    "tools":["React","Node.js","Postgres","Docker","VS Code"],
+    "education":"CS degree or proven projects/portfolio",
+    "salary":{"entry":"₹3-7 LPA","mid":"₹7-20 LPA","senior":"₹20-45 LPA","india":"₹3-45 LPA","global":"$60k-$150k"},
+    "careerGrowth":"Very good; can specialize in frontend/backend or move to lead roles",
+    "industryDemand":"Very High",
+    "difficulty":"Moderate",
+    "futureTrends":["Jamstack","Serverless","Edge computing"],
+    "jobTitles":["Frontend Engineer","Backend Engineer","Full Stack Developer"],
+    "bestFor":["Versatile coders","People who like building complete products"],
+    "roadmap":{"step1":"Learn frontend basics","step2":"Learn backend & DB","step3":"Build full projects","step4":"Deploy & optimize"}
+  },
+
+  "Mobile App Developer": {
+    "summary":"Builds mobile applications for Android, iOS, or cross-platform frameworks.",
+    "responsibilities":["Develop app features","Optimize performance","Release to stores","Fix bugs"],
+    "dayInLife":["Code UI","Test on devices","Handle store submissions","Collaborate with designers"],
+    "technicalSkills":["Kotlin/Swift/React Native/Flutter","APIs","Mobile UX"],
+    "softSkills":["User empathy","Attention to detail","Testing mindset"],
+    "tools":["Android Studio","Xcode","Flutter","React Native","Firebase"],
+    "education":"CS degree or strong portfolio",
+    "salary":{"entry":"₹3-7 LPA","mid":"₹7-20 LPA","senior":"₹20-45 LPA","india":"₹3-45 LPA","global":"$60k-$140k"},
+    "careerGrowth":"Good; can become lead mobile engineer or product specialist",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Cross-platform frameworks","Instant apps","App bundles"],
+    "jobTitles":["Android Developer","iOS Developer","Mobile Engineer"],
+    "bestFor":["Design-minded coders","People who love mobile UX"],
+    "roadmap":{"step1":"Learn platform basics (Kotlin/Swift or Flutter)","step2":"Build apps and publish","step3":"Learn performance & native APIs","step4":"Contribute to or lead mobile projects"}
+  },
+
+  "Blockchain Developer": {
+    "summary":"Develops decentralized applications and smart contracts on blockchain platforms.",
+    "responsibilities":["Write smart contracts","Implement dApps","Security auditing","Integrate wallets/APIs"],
+    "dayInLife":["Design token logic","Test contracts","Deploy to testnets/mainnet","Audit and optimize"],
+    "technicalSkills":["Solidity","Smart contract security","Cryptography basics"],
+    "softSkills":["Security mindset","Detail-oriented","Research"],
+    "tools":["Remix","Truffle","Hardhat","Metamask","Ethers.js"],
+    "education":"CS degree beneficial; strong self-learning and auditing skills",
+    "salary":{"entry":"₹4-10 LPA","mid":"₹10-30 LPA","senior":"₹30-80 LPA","india":"₹4-80 LPA","global":"$80k-$200k"},
+    "careerGrowth":"Niche but lucrative; can move into crypto research or architecture",
+    "industryDemand":"Moderate to High in crypto companies",
+    "difficulty":"High (security-critical)",
+    "futureTrends":["Layer 2 solutions","Interoperability","Smart contract security"],
+    "jobTitles":["Smart Contract Developer","Blockchain Engineer","dApp Developer"],
+    "bestFor":["Crypto enthusiasts","Careful programmers"],
+    "roadmap":{"step1":"Understand blockchain basics & Solidity","step2":"Build & deploy simple contracts","step3":"Learn security best practices","step4":"Contribute to protocols or audits"}
+  },
+
+  "UI/UX Designer": {
+    "summary":"Designs user interfaces and experiences that are intuitive, attractive, and usable.",
+    "responsibilities":["Design mockups","Prototype flows","Conduct user research","Handoff to developers"],
+    "dayInLife":["Sketch concepts","Create prototypes","User testing","Design reviews"],
+    "technicalSkills":["Figma/Sketch","Prototyping","Design systems"],
+    "softSkills":["User empathy","Communication","Visual sense"],
+    "tools":["Figma","Adobe XD","Sketch","InVision"],
+    "education":"Design degree or strong portfolio",
+    "salary":{"entry":"₹2-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹2-35 LPA","global":"$50k-$130k"},
+    "careerGrowth":"Good; can become lead designer, product designer, or design manager",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Design systems","AI-assisted design","Voice/UI"],
+    "jobTitles":["UX Designer","UI Designer","Product Designer"],
+    "bestFor":["Creative thinkers","Empathetic problem solvers"],
+    "roadmap":{"step1":"Learn design fundamentals & tools","step2":"Build case studies","step3":"Conduct user research","step4":"Join product teams & iterate"}
+  },
+
+  "Business Analyst": {
+    "summary":"Bridges business needs and technical teams; analyzes processes and requirements.",
+    "responsibilities":["Gather requirements","Document processes","Stakeholder communication","Assist product delivery"],
+    "dayInLife":["Meet stakeholders","Write specs","Analyze data","Support testing"],
+    "technicalSkills":["Excel","SQL basics","Process mapping"],
+    "softSkills":["Communication","Stakeholder management","Analytical thinking"],
+    "tools":["Jira","Confluence","Excel","Power BI"],
+    "education":"Business/Commerce/CS degree useful",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-12 LPA","senior":"₹12-25 LPA","india":"₹3-25 LPA","global":"$50k-$120k"},
+    "careerGrowth":"Can progress to product owner, PM, or analytics lead",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Data-driven analysis","Process automation"],
+    "jobTitles":["Business Analyst","Product Analyst","Requirements Analyst"],
+    "bestFor":["Analytical communicators","Detail-oriented individuals"],
+    "roadmap":{"step1":"Learn process mapping and requirements","step2":"Practice stakeholder communication","step3":"Learn analytics basics","step4":"Move into product or PM roles"}
+  },
+
+  "Product Manager": {
+    "summary":"Defines product vision, coordinates teams, and ensures product-market fit.",
+    "responsibilities":["Define roadmap","Coordinate cross-functional teams","Prioritize features","Measure outcomes"],
+    "dayInLife":["Prioritize roadmap","Meet engineering & design","Analyze metrics","Talk to customers"],
+    "technicalSkills":["Basic analytics","Roadmapping tools"],
+    "softSkills":["Leadership","Decision making","Customer empathy"],
+    "tools":["Aha!","Jira","Mixpanel","Figma"],
+    "education":"Varied — business/CS/engineering helpful",
+    "salary":{"entry":"₹6-12 LPA","mid":"₹12-30 LPA","senior":"₹30-70 LPA","india":"₹6-70 LPA","global":"$80k-$200k"},
+    "careerGrowth":"High; can become Director/VP of Product or founder",
+    "industryDemand":"High",
+    "difficulty":"High",
+    "futureTrends":["Product analytics","AI-driven product decisions"],
+    "jobTitles":["Associate PM","Product Manager","Group PM"],
+    "bestFor":["Strategic thinkers","User-focused leaders"],
+    "roadmap":{"step1":"Understand product lifecycle","step2":"Work on feature scoping","step3":"Learn analytics & user research","step4":"Lead cross-functional initiatives"}
+  },
+
+  "Project Manager": {
+    "summary":"Plans, executes, and closes projects; manages scope, schedule, and budget.",
+    "responsibilities":["Kickoff & planning","Track milestones","Manage risks","Coordinate teams"],
+    "dayInLife":["Status meetings","Risk mitigation","Stakeholder updates","Resource planning"],
+    "technicalSkills":["Project planning","PM tools"],
+    "softSkills":["Organization","Communication","Negotiation"],
+    "tools":["MS Project","Jira","Asana","Trello"],
+    "education":"Management/Engineering degree; PMP helpful",
+    "salary":{"entry":"₹4-8 LPA","mid":"₹8-18 LPA","senior":"₹18-40 LPA","india":"₹4-40 LPA","global":"$60k-$160k"},
+    "careerGrowth":"Can become PMO lead or program manager",
+    "industryDemand":"High",
+    "difficulty":"Moderate to High",
+    "futureTrends":["Agile program management","Hybrid methodologies"],
+    "jobTitles":["Project Coordinator","Project Manager","Program Manager"],
+    "bestFor":["Organized individuals","Problem solvers"],
+    "roadmap":{"step1":"Learn PM fundamentals","step2":"Manage small projects","step3":"Get certifications","step4":"Lead bigger programs"}
+  },
+
+  "HR Manager": {
+    "summary":"Manages talent acquisition, employee relations, and HR policies.",
+    "responsibilities":["Recruitment","Onboarding","Performance management","Policy implementation"],
+    "dayInLife":["Interviewing","Employee queries","HR operations","Policy updates"],
+    "technicalSkills":["HRIS tools","Payroll basics"],
+    "softSkills":["Empathy","Conflict resolution","Communication"],
+    "tools":["Workday","BambooHR","Zoho People","LinkedIn Recruiter"],
+    "education":"HR/Business degree; certifications helpful",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹3-35 LPA","global":"$40k-$120k"},
+    "careerGrowth":"HR lead, CHRO paths available",
+    "industryDemand":"Stable",
+    "difficulty":"Moderate",
+    "futureTrends":["People analytics","Remote workforce policies"],
+    "jobTitles":["HR Executive","Talent Manager","HR Business Partner"],
+    "bestFor":["Empathetic communicators","People-oriented"],
+    "roadmap":{"step1":"Learn recruitment basics","step2":"Get HR operations exposure","step3":"Work on performance & policies","step4":"Move into HRBP or leadership"}
+  },
+
+  "Operations Manager": {
+    "summary":"Ensures smooth daily operations, optimizes processes, and improves efficiency.",
+    "responsibilities":["Process improvement","Supply chain coordination","Vendor management","Team leadership"],
+    "dayInLife":["Monitor KPIs","Resolve operational issues","Coordinate teams"],
+    "technicalSkills":["Process mapping","Data analysis"],
+    "softSkills":["Decision making","Leadership"],
+    "tools":["ERP systems","Excel","BI tools"],
+    "education":"Business/Operations degree beneficial",
+    "salary":{"entry":"₹4-8 LPA","mid":"₹8-18 LPA","senior":"₹18-40 LPA","india":"₹4-40 LPA","global":"$50k-$140k"},
+    "careerGrowth":"Can become COO or operations director",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Automation","Supply chain resilience"],
+    "jobTitles":["Operations Executive","Operations Manager","COO"],
+    "bestFor":["Process-minded people","Leaders"],
+    "roadmap":{"step1":"Understand core ops processes","step2":"Improve workflows","step3":"Use BI for decisions","step4":"Lead broader operational areas"}
+  },
+
+  "Finance Manager": {
+    "summary":"Manages company finances, budgeting, reporting, and financial strategy.",
+    "responsibilities":["Budgeting","Financial reporting","Cash flow management","Forecasting"],
+    "dayInLife":["Review financials","Prepare reports","Meet stakeholders"],
+    "technicalSkills":["Accounting","Financial modeling","Excel"],
+    "softSkills":["Analytical thinking","Attention to detail"],
+    "tools":["Excel","Tally","SAP","QuickBooks"],
+    "education":"Commerce/Finance degree; CA/CFA helps",
+    "salary":{"entry":"₹4-10 LPA","mid":"₹10-25 LPA","senior":"₹25-60 LPA","india":"₹4-60 LPA","global":"$60k-$180k"},
+    "careerGrowth":"High; roles into FP&A, CFO track",
+    "industryDemand":"High",
+    "difficulty":"High",
+    "futureTrends":["Fintech","Automation in reporting"],
+    "jobTitles":["Financial Analyst","Finance Manager","Controller"],
+    "bestFor":["Number-oriented people","Strategic thinkers"],
+    "roadmap":{"step1":"Learn accounting & Excel","step2":"Practice financial models","step3":"Gain domain experience","step4":"Pursue advanced finance qualifications"}
+  },
+
+  "Sales Manager": {
+    "summary":"Leads sales teams to acquire customers and grow revenue.",
+    "responsibilities":["Set targets","Coach sales reps","Build client relationships","Track KPIs"],
+    "dayInLife":["Sales meetings","Pipeline reviews","Client negotiations","Training"],
+    "technicalSkills":["CRM usage","Sales strategy"],
+    "softSkills":["Negotiation","People management","Communication"],
+    "tools":["Salesforce","HubSpot","Excel"],
+    "education":"Business/any degree; sales experience critical",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-45 LPA","india":"₹3-45 LPA","global":"$40k-$150k"},
+    "careerGrowth":"Good; roles to Head of Sales or CRO",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Data-driven sales","Remote selling"],
+    "jobTitles":["Sales Executive","Sales Manager","Head of Sales"],
+    "bestFor":["Persuasive communicators","Target-driven individuals"],
+    "roadmap":{"step1":"Learn sales fundamentals","step2":"Build relationships and pipeline","step3":"Manage teams","step4":"Scale sales processes"}
+  },
+
+  "Business Development Executive": {
+    "summary":"Identifies and pursues new growth opportunities and partnerships.",
+    "responsibilities":["Prospecting","Partnerships","Pitching","Market research"],
+    "dayInLife":["Reach out to leads","Meet partners","Prepare proposals"],
+    "technicalSkills":["CRM","Market analysis"],
+    "softSkills":["Networking","Negotiation"],
+    "tools":["LinkedIn Sales Navigator","CRM tools","Google Sheets"],
+    "education":"Business/Any degree; communication skills matter",
+    "salary":{"entry":"₹2.5-6 LPA","mid":"₹6-14 LPA","senior":"₹14-35 LPA","india":"₹2.5-35 LPA","global":"$35k-$120k"},
+    "careerGrowth":"Leads to partnerships, sales leadership, or strategic roles",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Partnership ecosystems","B2B platforms"],
+    "jobTitles":["BD Executive","Partnerships Manager","Growth Manager"],
+    "bestFor":["Networkers","Strategic communicators"],
+    "roadmap":{"step1":"Learn prospecting","step2":"Build relationships","step3":"Close small deals","step4":"Manage strategic partnerships"}
+  },
+
+  "Marketing Manager": {
+    "summary":"Creates and executes marketing strategies to build brand and demand.",
+    "responsibilities":["Campaign planning","Content strategy","Measure ROI","Manage channels"],
+    "dayInLife":["Campaign reviews","Content approvals","Performance analysis","Team coordination"],
+    "technicalSkills":["Digital marketing","Analytics"],
+    "softSkills":["Creativity","Strategic thinking","Communication"],
+    "tools":["Google Ads","Facebook Ads","Analytics","Mailchimp"],
+    "education":"Marketing/Business degree or experience",
+    "salary":{"entry":"₹3-8 LPA","mid":"₹8-20 LPA","senior":"₹20-50 LPA","india":"₹3-50 LPA","global":"$50k-$160k"},
+    "careerGrowth":"Good; roles to Head of Marketing or CMO",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Performance marketing","AI-driven personalization"],
+    "jobTitles":["Marketing Executive","Marketing Manager","Growth Manager"],
+    "bestFor":["Creative strategists","Analytical marketers"],
+    "roadmap":{"step1":"Learn digital fundamentals","step2":"Run small campaigns","step3":"Analyze ROI & iterate","step4":"Lead larger campaigns"}
+  },
+
+  "Entrepreneur / Startup Founder": {
+    "summary":"Builds and scales a business; wears multiple hats across product, sales, and ops.",
+    "responsibilities":["Define vision","Fundraising","Team building","Product-market fit"],
+    "dayInLife":["Strategy calls","Recruiting","Investor updates","Problem-solving"],
+    "technicalSkills":["Business modeling","Product understanding"],
+    "softSkills":["Resilience","Leadership","Decision-making"],
+    "tools":["Pitch decks","Analytics","CRM"],
+    "education":"Varied; practical experience and networks matter",
+    "salary":{"entry":"Variable","mid":"Variable","senior":"Variable","india":"Highly variable","global":"Highly variable"},
+    "careerGrowth":"High risk, high reward",
+    "industryDemand":"Opportunistic",
+    "difficulty":"Very High",
+    "futureTrends":["Platform businesses","SaaS expansion","AI startups"],
+    "jobTitles":["Founder","Co-founder","CEO"],
+    "bestFor":["Risk-takers","Problem solvers","Visionaries"],
+    "roadmap":{"step1":"Validate idea & market","step2":"Build MVP","step3":"Get early customers","step4":"Scale & raise funds"}
+  },
+
+  "Graphic Designer": {
+    "summary":"Creates visuals for branding, marketing, and product interfaces.",
+    "responsibilities":["Design assets","Brand identity","Collaborate with teams","Iterate on feedback"],
+    "dayInLife":["Sketching","Designing","Client reviews","Finalizing assets"],
+    "technicalSkills":["Typography","Layout","Color theory","Illustration"],
+    "softSkills":["Creativity","Time management","Communication"],
+    "tools":["Adobe Photoshop","Illustrator","Figma"],
+    "education":"Design degree or strong portfolio",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$35k-$100k"},
+    "careerGrowth":"Good; senior designer or art director roles",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Motion graphics","Design systems","AI-assisted design"],
+    "jobTitles":["Graphic Designer","Visual Designer","Art Director"],
+    "bestFor":["Visual thinkers","Creative problem solvers"],
+    "roadmap":{"step1":"Learn design basics","step2":"Build a portfolio","step3":"Specialize (branding/UI)","step4":"Lead projects"}
+  },
+
+  "Video Editor": {
+    "summary":"Assembles video footage into polished final products for marketing or entertainment.",
+    "responsibilities":["Edit footage","Color grade","Add effects","Export for platforms"],
+    "dayInLife":["Review footage","Cut & sequence","Add audio & effects","Export"],
+    "technicalSkills":["Editing","Color correction","Motion graphics"],
+    "softSkills":["Storytelling","Attention to detail"],
+    "tools":["Premiere Pro","Final Cut","After Effects"],
+    "education":"Media/film background or portfolio",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$30k-$100k"},
+    "careerGrowth":"Freelance and agency roles common; senior editors in media houses",
+    "industryDemand":"High in content-first companies",
+    "difficulty":"Moderate",
+    "futureTrends":["Short-form video","AI-assisted editing"],
+    "jobTitles":["Video Editor","Motion Designer","Post Producer"],
+    "bestFor":["Storytellers","Visual editors"],
+    "roadmap":{"step1":"Learn editing basics","step2":"Practice with real projects","step3":"Learn motion graphics","step4":"Build showreel"}
+  },
+
+  "Animator / Motion Designer": {
+    "summary":"Creates animated visuals for video, UX, and marketing.",
+    "responsibilities":["Animate scenes","Create motion graphics","Collaborate with creatives","Optimize for platforms"],
+    "dayInLife":["Storyboard","Animate","Review","Refine"],
+    "technicalSkills":["Animation principles","After Effects","3D basics"],
+    "softSkills":["Creativity","Patience","Attention to timing"],
+    "tools":["After Effects","Cinema 4D","Toon Boom"],
+    "education":"Animation or design degree; portfolio essential",
+    "salary":{"entry":"₹2.5-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹2.5-35 LPA","global":"$35k-$110k"},
+    "careerGrowth":"Good; senior motion designer or director roles",
+    "industryDemand":"Growing",
+    "difficulty":"High (skill and time intensive)",
+    "futureTrends":["Realtime animation","AR/VR content"],
+    "jobTitles":["Motion Designer","Animator","Cinematic Artist"],
+    "bestFor":["Creative animators","Timing-focused artists"],
+    "roadmap":{"step1":"Learn 2D principles","step2":"Master AE and plugins","step3":"Study 3D basics","step4":"Build commercial reel"}
+  },
+
+  "Content Writer": {
+    "summary":"Produces written content for blogs, marketing, documentation, and SEO.",
+    "responsibilities":["Write articles","Research topics","Optimize for SEO","Edit content"],
+    "dayInLife":["Research","Write drafts","Edit & optimize","Publish"],
+    "technicalSkills":["SEO basics","Research","Copywriting"],
+    "softSkills":["Clarity","Adaptability","Storytelling"],
+    "tools":["Google Docs","WordPress","Ahrefs","Grammarly"],
+    "education":"Any degree; portfolio of writing samples important",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$30k-$90k"},
+    "careerGrowth":"Good; content leads, editors, and strategists",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["AI-assisted writing","Content strategy emphasis"],
+    "jobTitles":["Content Writer","Copywriter","Content Strategist"],
+    "bestFor":["Good communicators","Curious researchers"],
+    "roadmap":{"step1":"Practice writing regularly","step2":"Learn SEO and niches","step3":"Build portfolio","step4":"Aim for content lead roles"}
+  },
+
+  "Social Media Manager": {
+    "summary":"Plans and executes social media strategies to grow brand and engagement.",
+    "responsibilities":["Create content calendar","Engage community","Run campaigns","Analyze metrics"],
+    "dayInLife":["Schedule posts","Monitor mentions","Run paid campaigns","Report KPIs"],
+    "technicalSkills":["Content planning","Analytics","Ad platforms"],
+    "softSkills":["Creativity","Community management","Communication"],
+    "tools":["Buffer","Hootsuite","Meta Ads","Canva"],
+    "education":"Marketing/Communications background helpful",
+    "salary":{"entry":"₹2.5-5 LPA","mid":"₹5-12 LPA","senior":"₹12-28 LPA","india":"₹2.5-28 LPA","global":"$30k-$90k"},
+    "careerGrowth":"Good; senior social roles and community leadership",
+    "industryDemand":"High",
+    "difficulty":"Moderate",
+    "futureTrends":["Short video dominance","Community monetization"],
+    "jobTitles":["Social Media Executive","Community Manager","Social Lead"],
+    "bestFor":["Creative storytellers","People-oriented"],
+    "roadmap":{"step1":"Understand platforms & trends","step2":"Run content experiments","step3":"Measure & optimize","step4":"Scale campaigns & teams"}
+  },
+
+  "Digital Marketing Specialist": {
+    "summary":"Executes online marketing across channels to drive traffic and conversions.",
+    "responsibilities":["Run paid search/social","SEO","Email marketing","Conversion optimization"],
+    "dayInLife":["Analyze campaign performance","Set bids","Write ads","A/B testing"],
+    "technicalSkills":["SEO","PPC","Analytics","Email tools"],
+    "softSkills":["Analytical mindset","Copywriting","Experimentation"],
+    "tools":["Google Ads","Facebook Ads","Google Analytics","Mailchimp"],
+    "education":"Marketing background helpful",
+    "salary":{"entry":"₹3-7 LPA","mid":"₹7-18 LPA","senior":"₹18-40 LPA","india":"₹3-40 LPA","global":"$40k-$130k"},
+    "careerGrowth":"High; growth and performance marketing roles",
+    "industryDemand":"Very High",
+    "difficulty":"Moderate",
+    "futureTrends":["Automation","Personalization","AI in ads"],
+    "jobTitles":["SEM Specialist","Growth Marketer","Performance Marketer"],
+    "bestFor":["Analytical creatives","Numbers-and-content mix"],
+    "roadmap":{"step1":"Learn core channels (SEO/PPC)","step2":"Run small campaigns","step3":"Measure & scale","step4":"Lead growth initiatives"}
+  },
+
+  "Photographer": {
+    "summary":"Captures photos for events, marketing, products, and storytelling.",
+    "responsibilities":["Shoot sessions","Edit photos","Manage equipment","Client communication"],
+    "dayInLife":["Plan shoots","Capture images","Edit and deliver","Client follow-up"],
+    "technicalSkills":["Composition","Lighting","Editing"],
+    "softSkills":["Patience","Client handling","Creativity"],
+    "tools":["DSLR/Mirrorless cameras","Lightroom","Photoshop"],
+    "education":"Photography courses/portfolio important",
+    "salary":{"entry":"₹2-6 LPA","mid":"₹6-15 LPA","senior":"₹15-40 LPA","india":"₹2-40 LPA","global":"$25k-$120k"},
+    "careerGrowth":"Freelance or in-house roles; niche specialties pay well",
+    "industryDemand":"Steady",
+    "difficulty":"Moderate",
+    "futureTrends":["Short-form visuals","Commercial photography demand"],
+    "jobTitles":["Photographer","Commercial Photographer","Product Photographer"],
+    "bestFor":["Visual storytellers","Hands-on creatives"],
+    "roadmap":{"step1":"Learn camera basics","step2":"Build portfolio","step3":"Specialize (product/event)","step4":"Market yourself & scale"}
+  },
+
+  "Interior Designer": {
+    "summary":"Designs functional and beautiful interior spaces for homes and businesses.",
+    "responsibilities":["Space planning","Material selection","Client consultations","Project management"],
+    "dayInLife":["Concept sketches","Client meetings","Source materials","Oversee installations"],
+    "technicalSkills":["AutoCAD","3D rendering","Space planning"],
+    "softSkills":["Client management","Aesthetic sense"],
+    "tools":["AutoCAD","SketchUp","Photoshop"],
+    "education":"Design degree or certification",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-18 LPA","senior":"₹18-45 LPA","india":"₹3-45 LPA","global":"$30k-$120k"},
+    "careerGrowth":"Good; senior designer or firm owner roles",
+    "industryDemand":"Steady",
+    "difficulty":"Moderate",
+    "futureTrends":["Sustainable materials","Smart homes"],
+    "jobTitles":["Interior Designer","Space Planner","Design Consultant"],
+    "bestFor":["Aesthetic thinkers","Client-focused creators"],
+    "roadmap":{"step1":"Learn fundamentals & tools","step2":"Create portfolio projects","step3":"Gain client experience","step4":"Lead projects or start practice"}
+  },
+
+  "Fashion Designer": {
+    "summary":"Designs clothing, accessories and leads the creative direction for apparel.",
+    "responsibilities":["Sketch designs","Select fabrics","Oversee production","Follow trends"],
+    "dayInLife":["Sketching","Sample reviews","Trend analysis","Client fittings"],
+    "technicalSkills":["Pattern making","Sewing basics","Textile knowledge"],
+    "softSkills":["Creativity","Trend awareness","Networking"],
+    "tools":["Adobe Illustrator","CLO 3D","Moodboards"],
+    "education":"Fashion design degree preferred",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-15 LPA","senior":"₹15-40 LPA","india":"₹2-40 LPA","global":"$25k-$120k"},
+    "careerGrowth":"Can work for brands or freelance; senior designer roles pay more",
+    "industryDemand":"Moderate",
+    "difficulty":"High (competitive)",
+    "futureTrends":["Sustainable fashion","Digital textiles"],
+    "jobTitles":["Fashion Designer","Apparel Designer","Creative Director"],
+    "bestFor":["Creative trendsetters","Hands-on makers"],
+    "roadmap":{"step1":"Learn design and textiles","step2":"Build portfolio","step3":"Intern at brands","step4":"Launch capsule collections"}
+  },
+
+  "Game Designer": {
+    "summary":"Designs gameplay systems, levels, and player experiences for games.",
+    "responsibilities":["Concept design","Level design","Balance systems","Playtesting"],
+    "dayInLife":["Design docs","Prototyping","Playtests","Iterate"],
+    "technicalSkills":["Game mechanics","Level editors","Scripting basics"],
+    "softSkills":["Creative thinking","Collaboration","Iteration"],
+    "tools":["Unity","Unreal","Tiled","Figma for UX"],
+    "education":"Game design or CS; strong portfolio required",
+    "salary":{"entry":"₹3-8 LPA","mid":"₹8-20 LPA","senior":"₹20-50 LPA","india":"₹3-50 LPA","global":"$40k-$140k"},
+    "careerGrowth":"Good; lead designer or creative director paths",
+    "industryDemand":"Growing",
+    "difficulty":"High (competitive, multidisciplinary)",
+    "futureTrends":["AR/VR games","Live service models"],
+    "jobTitles":["Game Designer","Level Designer","System Designer"],
+    "bestFor":["Players turned designers","Systems thinkers"],
+    "roadmap":{"step1":"Learn game fundamentals","step2":"Make small prototypes","step3":"Build portfolio","step4":"Join studios or indie teams"}
+  },
+
+  "Doctor": {
+    "summary":"Diagnoses and treats patients; practices medicine across specialties.",
+    "responsibilities":["Diagnose conditions","Prescribe treatment","Perform procedures","Patient follow-up"],
+    "dayInLife":["Patient rounds","Consultations","Procedures","Documentation"],
+    "technicalSkills":["Clinical knowledge","Diagnostic skills"],
+    "softSkills":["Empathy","Decision-making","Stress management"],
+    "tools":["Medical devices specific to specialty"],
+    "education":"MBBS + specialization (MD/MS) for higher pay",
+    "salary":{"entry":"₹6-12 LPA","mid":"₹12-40 LPA","senior":"₹40-150 LPA","india":"₹6-150 LPA","global":"$80k-$300k"},
+    "careerGrowth":"High; specialist consultants and private practice",
+    "industryDemand":"Very High",
+    "difficulty":"Very High (long training)",
+    "futureTrends":["Telemedicine","AI-assisted diagnostics"],
+    "jobTitles":["General Physician","Surgeon","Specialist"],
+    "bestFor":["Compassionate caregivers","Science-driven individuals"],
+    "roadmap":{"step1":"Complete MBBS","step2":"Internship & residency","step3":"Specialize if desired","step4":"Practice & continuous learning"}
+  },
+
+  "Nurse": {
+    "summary":"Provides patient care, supports doctors, and monitors patient health.",
+    "responsibilities":["Patient care","Administer medications","Monitor vitals","Assist procedures"],
+    "dayInLife":["Ward rounds","Medication administration","Patient education"],
+    "technicalSkills":["Clinical care","Basic procedures"],
+    "softSkills":["Empathy","Patience","Teamwork"],
+    "tools":["Clinical equipment","EMR systems"],
+    "education":"BSc Nursing or diploma; specializations available",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$25k-$90k"},
+    "careerGrowth":"Good; senior nurse roles, nurse practitioner paths",
+    "industryDemand":"Very High",
+    "difficulty":"Moderate to High",
+    "futureTrends":["Specialized nursing roles","Telehealth nursing"],
+    "jobTitles":["Staff Nurse","Charge Nurse","Nurse Educator"],
+    "bestFor":["Caring individuals","Those who handle routine and stress"],
+    "roadmap":{"step1":"Complete nursing degree","step2":"Gain clinical experience","step3":"Specialize","step4":"Pursue leadership or advanced practice"}
+  },
+
+  "Pharmacist": {
+    "summary":"Prepares and dispenses medications and advises on safe use.",
+    "responsibilities":["Dispense medicines","Patient counseling","Inventory management","Regulatory compliance"],
+    "dayInLife":["Process prescriptions","Counsel patients","Manage stock"],
+    "technicalSkills":["Pharmacology","Drug interactions","Compounding"],
+    "softSkills":["Attention to detail","Communication"],
+    "tools":["Pharmacy management systems"],
+    "education":"BPharm/MPharm",
+    "salary":{"entry":"₹2.5-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹2.5-35 LPA","global":"$40k-$110k"},
+    "careerGrowth":"Pharma industry, hospital pharmacist, regulatory roles",
+    "industryDemand":"Stable",
+    "difficulty":"Moderate",
+    "futureTrends":["Clinical pharmacy roles","Pharma tech integration"],
+    "jobTitles":["Retail Pharmacist","Clinical Pharmacist","Regulatory Affairs"],
+    "bestFor":["Detail-oriented","Healthcare-focused"],
+    "roadmap":{"step1":"Complete BPharm","step2":"Gain pharmacy experience","step3":"Consider MPharm or clinical roles","step4":"Move into industry or clinics"}
+  },
+
+  "Biomedical Engineer": {
+    "summary":"Designs medical devices and technologies that improve patient care.",
+    "responsibilities":["Device design","Testing & validation","Clinical collaboration","Regulatory compliance"],
+    "dayInLife":["Prototype devices","Run tests","Coordinate with clinicians"],
+    "technicalSkills":["Biomedical design","Electronics","Programming basics"],
+    "softSkills":["Cross-discipline communication","Problem solving"],
+    "tools":["CAD","Lab equipment","Signal processing tools"],
+    "education":"BTech in Biomedical Engineering or related",
+    "salary":{"entry":"₹3-8 LPA","mid":"₹8-20 LPA","senior":"₹20-50 LPA","india":"₹3-50 LPA","global":"$50k-$140k"},
+    "careerGrowth":"Good; R&D and regulatory roles",
+    "industryDemand":"Growing",
+    "difficulty":"High",
+    "futureTrends":["Wearables","Point-of-care devices"],
+    "jobTitles":["R&D Engineer","Clinical Engineer","Regulatory Engineer"],
+    "bestFor":["Interdisciplinary engineers","Healthcare-tech innovators"],
+    "roadmap":{"step1":"Learn bio fundamentals & electronics","step2":"Work on device projects","step3":"Understand regulations","step4":"Collaborate with clinicians"}
+  },
+
+  "Clinical Research Associate": {
+    "summary":"Manages clinical trials and ensures compliance with protocols and regulations.",
+    "responsibilities":["Monitor trials","Data collection","Ensure GCP compliance","Liaise with investigators"],
+    "dayInLife":["Site visits","Data reviews","Regulatory paperwork"],
+    "technicalSkills":["Clinical trial knowledge","GCP","Data handling"],
+    "softSkills":["Attention to detail","Coordination"],
+    "tools":["CTMS","EDC systems"],
+    "education":"Life sciences or pharmacy background; clinical research cert beneficial",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹3-35 LPA","global":"$40k-$120k"},
+    "careerGrowth":"Paths into clinical project management or regulatory affairs",
+    "industryDemand":"Growing with pharma/biotech",
+    "difficulty":"Moderate",
+    "futureTrends":["Decentralized trials","Data-driven monitoring"],
+    "jobTitles":["CRA","Clinical Trial Manager","Study Coordinator"],
+    "bestFor":["Organized individuals","Detail-oriented"],
+    "roadmap":{"step1":"Learn clinical trial basics","step2":"Gain site experience","step3":"Get CRA roles","step4":"Move to project management"}
+  },
+
+  "Nutritionist / Dietician": {
+    "summary":"Advises on nutrition and designs diet plans for health and performance.",
+    "responsibilities":["Assess clients","Plan diets","Monitor progress","Educate patients"],
+    "dayInLife":["Consultations","Plan updates","Research"],
+    "technicalSkills":["Nutrition science","Diet planning"],
+    "softSkills":["Empathy","Communication"],
+    "tools":["Diet tracking apps","Food databases"],
+    "education":"BSc/MSc in Nutrition or Dietetics",
+    "salary":{"entry":"₹2-4 LPA","mid":"₹4-10 LPA","senior":"₹10-30 LPA","india":"₹2-30 LPA","global":"$30k-$90k"},
+    "careerGrowth":"Private practice, corporate wellness, sports nutrition",
+    "industryDemand":"Growing",
+    "difficulty":"Moderate",
+    "futureTrends":["Tele-nutrition","Personalized diets"],
+    "jobTitles":["Dietician","Nutritionist","Wellness Coach"],
+    "bestFor":["Health-focused","Good communicators"],
+    "roadmap":{"step1":"Study nutrition","step2":"Gain clinical or coaching experience","step3":"Build client base","step4":"Scale through content or programs"}
+  },
+
+  "Psychologist": {
+    "summary":"Studies behavior and mental processes; provides therapy and assessments.",
+    "responsibilities":["Assess clients","Provide therapy","Conduct research","Maintain records"],
+    "dayInLife":["Sessions","Assessment scoring","Report writing"],
+    "technicalSkills":["Clinical assessment","Research methods"],
+    "softSkills":["Empathy","Listening","Confidentiality"],
+    "tools":["Assessment tools","EMR"],
+    "education":"MA/MSc and clinical qualifications (PhD/PsyD often required for specialization)",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-40 LPA","india":"₹3-40 LPA","global":"$40k-$120k"},
+    "careerGrowth":"Clinical practice, research, or organizational consulting",
+    "industryDemand":"Steady and growing",
+    "difficulty":"High (emotional labor & long training)",
+    "futureTrends":["Teletherapy","Digital mental health solutions"],
+    "jobTitles":["Clinical Psychologist","Counselor","Researcher"],
+    "bestFor":["Empathetic listeners","Analytical thinkers"],
+    "roadmap":{"step1":"Complete psychology degrees","step2":"Gain supervised clinical hours","step3":"Get licensure","step4":"Specialize or open practice"}
+  },
+
+  "Dentist": {
+    "summary":"Provides oral health care, treatments, and surgeries related to teeth and gums.",
+    "responsibilities":["Examine patients","Perform procedures","Provide preventive care","Manage clinic operations"],
+    "dayInLife":["Consultations","Procedures","Follow-ups","Clinic admin"],
+    "technicalSkills":["Dental procedures","Anatomy knowledge"],
+    "softSkills":["Manual dexterity","Patient communication"],
+    "tools":["Dental chair equipment","Radiography tools"],
+    "education":"BDS and possible specialization (MDS)",
+    "salary":{"entry":"₹4-10 LPA","mid":"₹10-30 LPA","senior":"₹30-80 LPA","india":"₹4-80 LPA","global":"$60k-$200k"},
+    "careerGrowth":"Private practice and specialist roles",
+    "industryDemand":"Steady",
+    "difficulty":"High (specialized training)",
+    "futureTrends":["Digital dentistry","Cosmetic dentistry demand"],
+    "jobTitles":["Dentist","Orthodontist","Endodontist"],
+    "bestFor":["Hands-on caregivers","Detail-oriented"],
+    "roadmap":{"step1":"Complete BDS","step2":"Gain clinical experience","step3":"Specialize if desired","step4":"Build practice or join clinics"}
+  },
+
+  "Physiotherapist": {
+    "summary":"Helps patients restore movement and function through exercises and therapy.",
+    "responsibilities":["Assess patients","Design therapy plans","Rehabilitate injuries","Educate patients"],
+    "dayInLife":["Therapy sessions","Assessments","Progress tracking"],
+    "technicalSkills":["Manual therapy","Exercise prescription"],
+    "softSkills":["Patience","Communication"],
+    "tools":["Therapy equipment","Electrotherapy devices"],
+    "education":"BPT/MPT",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$25k-$90k"},
+    "careerGrowth":"Clinic owner, sports physiotherapy, rehab centers",
+    "industryDemand":"Growing",
+    "difficulty":"Moderate",
+    "futureTrends":["Sports physiotherapy","Tele-rehab"],
+    "jobTitles":["Physiotherapist","Rehab Specialist","Sports Physiotherapist"],
+    "bestFor":["Hands-on healers","Patient-focused"],
+    "roadmap":{"step1":"Complete BPT","step2":"Gain clinical experience","step3":"Specialize","step4":"Open practice or join sports teams"}
+  },
+
+  "Lab Technician": {
+    "summary":"Performs lab tests and prepares specimens for analysis in medical or research labs.",
+    "responsibilities":["Collect samples","Run tests","Maintain equipment","Record results"],
+    "dayInLife":["Sample prep","Testing","Reporting","Equipment maintenance"],
+    "technicalSkills":["Lab protocols","Equipment use"],
+    "softSkills":["Attention to detail","Discipline"],
+    "tools":["Lab analyzers","Microscopes","LIMS"],
+    "education":"Diploma/degree in medical lab technology",
+    "salary":{"entry":"₹2-4 LPA","mid":"₹4-8 LPA","senior":"₹8-18 LPA","india":"₹2-18 LPA","global":"$20k-$60k"},
+    "careerGrowth":"Senior lab tech, supervisor, or research roles",
+    "industryDemand":"Steady",
+    "difficulty":"Moderate",
+    "futureTrends":["Automation in labs","Point-of-care testing"],
+    "jobTitles":["Lab Technician","Medical Technologist","Lab Supervisor"],
+    "bestFor":["Methodical individuals","Those comfortable with protocols"],
+    "roadmap":{"step1":"Complete diploma/degree","step2":"Gain lab experience","step3":"Learn instruments & QC","step4":"Move to supervisory roles"}
+  },
+
+  "Teacher / Educator": {
+    "summary":"Teaches students, prepares lessons, and assesses learning across grade levels.",
+    "responsibilities":["Lesson planning","Classroom instruction","Assessment","Student mentorship"],
+    "dayInLife":["Teach classes","Prepare materials","Grade assignments","Parent communication"],
+    "technicalSkills":["Subject expertise","Pedagogy"],
+    "softSkills":["Patience","Communication","Empathy"],
+    "tools":["LMS","Presentation tools","Assessment tools"],
+    "education":"BEd for school teachers; subject degree required",
+    "salary":{"entry":"₹2-4 LPA","mid":"₹4-10 LPA","senior":"₹10-25 LPA","india":"₹2-25 LPA","global":"$25k-$80k"},
+    "careerGrowth":"Senior teacher, head of department, educational leadership",
+    "industryDemand":"Consistent",
+    "difficulty":"Moderate",
+    "futureTrends":["EdTech","Blended learning"],
+    "jobTitles":["School Teacher","Lecturer","Educational Consultant"],
+    "bestFor":["Patient communicators","Those passionate about learning"],
+    "roadmap":{"step1":"Complete subject degree","step2":"Get teaching certification","step3":"Gain classroom experience","step4":"Move to leadership or specialist roles"}
+  },
+
+  "Professor": {
+    "summary":"Teaches at the higher-education level and conducts research in specialized fields.",
+    "responsibilities":["Lecture delivery","Supervise research","Publish papers","Assess students"],
+    "dayInLife":["Lectures","Research","Supervision","Admin meetings"],
+    "technicalSkills":["Research methodology","Teaching skills"],
+    "softSkills":["Mentoring","Presentation"],
+    "tools":["Research databases","Statistical software"],
+    "education":"PhD usually required",
+    "salary":{"entry":"₹6-12 LPA","mid":"₹12-30 LPA","senior":"₹30-80 LPA","india":"₹6-80 LPA","global":"$60k-$200k"},
+    "careerGrowth":"Tenure track, department head, research leadership",
+    "industryDemand":"Stable in academia",
+    "difficulty":"High (research & publishing)",
+    "futureTrends":["Interdisciplinary research","Online education"],
+    "jobTitles":["Assistant Professor","Associate Professor","Professor"],
+    "bestFor":["Research-minded","Passionate teachers"],
+    "roadmap":{"step1":"Complete PhD","step2":"Publish research","step3":"Teach & supervise","step4":"Apply for tenure and leadership"}
+  },
+
+  "Research Scientist": {
+    "summary":"Conducts scientific research to advance knowledge in a domain or develop new tech.",
+    "responsibilities":["Design studies","Perform experiments","Publish papers","Collaborate with teams"],
+    "dayInLife":["Research planning","Experimentation","Data analysis","Writing papers"],
+    "technicalSkills":["Research methods","Domain-specific techniques"],
+    "softSkills":["Curiosity","Critical thinking"],
+    "tools":["Lab equipment","Analysis software"],
+    "education":"PhD usually preferred",
+    "salary":{"entry":"₹6-12 LPA","mid":"₹12-30 LPA","senior":"₹30-90 LPA","india":"₹6-90 LPA","global":"$70k-$200k"},
+    "careerGrowth":"Academic or industry research leadership",
+    "industryDemand":"Strong in R&D sectors",
+    "difficulty":"High",
+    "futureTrends":["AI-driven research","Interdisciplinary projects"],
+    "jobTitles":["Research Scientist","Principal Scientist","R&D Lead"],
+    "bestFor":["Curious investigators","Methodical thinkers"],
+    "roadmap":{"step1":"Get advanced degree","step2":"Work in labs/projects","step3":"Publish & network","step4":"Lead research programs"}
+  },
+
+  "Academic Counselor": {
+    "summary":"Guides students on academics, career choices, and higher education planning.",
+    "responsibilities":["Counsel students","Prepare plans","Coordinate with parents","Offer resources"],
+    "dayInLife":["One-on-one sessions","Career assessments","Workshops"],
+    "technicalSkills":["Career assessment tools","Education pathways knowledge"],
+    "softSkills":["Listening","Guidance"],
+    "tools":["Assessment tools","CRM"],
+    "education":"Psychology/education degree helpful",
+    "salary":{"entry":"₹2-5 LPA","mid":"₹5-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"$30k-$90k"},
+    "careerGrowth":"School/college counselor lead, private practice",
+    "industryDemand":"Growing with career services",
+    "difficulty":"Moderate",
+    "futureTrends":["Online counseling","Data-driven guidance"],
+    "jobTitles":["Academic Counselor","Career Advisor","College Counselor"],
+    "bestFor":["Good listeners","Student-focused"],
+    "roadmap":{"step1":"Learn counseling basics","step2":"Gain experience in schools","step3":"Get certifications","step4":"Offer specialized programs"}
+  },
+
+  "Curriculum Developer": {
+    "summary":"Designs curricula and educational materials aligned with learning outcomes.",
+    "responsibilities":["Design courses","Create assessments","Align with standards","Train teachers"],
+    "dayInLife":["Content creation","Review standards","Pilot materials"],
+    "technicalSkills":["Instructional design","Assessment design"],
+    "softSkills":["Structured thinking","Collaboration"],
+    "tools":["LMS","Authoring tools","Storyboarding"],
+    "education":"Education/Instructional design background",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-15 LPA","senior":"₹15-35 LPA","india":"₹3-35 LPA","global":"$40k-$110k"},
+    "careerGrowth":"Senior instructional designer or academic lead",
+    "industryDemand":"Growing with EdTech",
+    "difficulty":"Moderate",
+    "futureTrends":["Adaptive learning","Microlearning"],
+    "jobTitles":["Curriculum Developer","Instructional Designer","Learning Experience Designer"],
+    "bestFor":["Structured creators","Education-focused"],
+    "roadmap":{"step1":"Learn pedagogy","step2":"Create sample modules","step3":"Pilot & iterate","step4":"Scale curriculum"}
+  },
+
+  "Lawyer": {
+    "summary":"Advises clients on legal matters and represents them in courts or negotiations.",
+    "responsibilities":["Legal research","Drafting documents","Client representation","Negotiation"],
+    "dayInLife":["Research cases","Draft filings","Client meetings","Court appearances"],
+    "technicalSkills":["Legal research","Drafting"],
+    "softSkills":["Argumentation","Negotiation","Ethics"],
+    "tools":["Legal databases","Document management"],
+    "education":"LLB and bar qualification",
+    "salary":{"entry":"₹3-6 LPA","mid":"₹6-20 LPA","senior":"₹20-80 LPA","india":"₹3-80 LPA","global":"$50k-$200k"},
+    "careerGrowth":"Partner, counsel, or corporate legal leadership",
+    "industryDemand":"Steady",
+    "difficulty":"High (long study and exams)",
+    "futureTrends":["Legal tech","Alt legal services"],
+    "jobTitles":["Associate","Senior Associate","Partner"],
+    "bestFor":["Strong arguers","Ethical decision-makers"],
+    "roadmap":{"step1":"Complete LLB","step2":"Pass bar & internships","step3":"Gain practice experience","step4":"Specialize or rise to partnership"}
+  },
+
+  "Judge": {
+    "summary":"Presides over court proceedings and adjudicates legal disputes.",
+    "responsibilities":["Hear cases","Interpret law","Deliver judgments","Manage court proceedings"],
+    "dayInLife":["Review briefs","Hear cases","Write judgments"],
+    "technicalSkills":["Deep legal knowledge","Judicial writing"],
+    "softSkills":["Impartiality","Analytical reasoning"],
+    "tools":["Legal references","Court procedures"],
+    "education":"Extensive legal experience; often senior advocate background",
+    "salary":{"entry":"Government scale varies","mid":"Senior govt scale","senior":"High for senior positions","india":"Varies","global":"Varies"},
+    "careerGrowth":"Judicial appointments usually late-career",
+    "industryDemand":"Selective",
+    "difficulty":"Very High (experience & reputation needed)",
+    "futureTrends":["E-courts","Case management systems"],
+    "jobTitles":["Judge","Magistrate"],
+    "bestFor":["Impartial thinkers","Experienced lawyers"],
+    "roadmap":{"step1":"Practice law extensively","step2":"Gain reputation & experience","step3":"Apply or be considered for bench","step4":"Serve and maintain judicial ethics"}
+  },
+
+  "Civil Services Officer (IAS/IPS)": {
+    "summary":"Senior public servants responsible for administration, policy, and enforcement.",
+    "responsibilities":["Policy implementation","Public administration","Law & order (IPS)","Development programs"],
+    "dayInLife":["Field inspections","Meet stakeholders","Policy execution"],
+    "technicalSkills":["Administrative knowledge","Policy analysis"],
+    "softSkills":["Leadership","Decision making"],
+    "tools":["Administrative systems","Public data"],
+    "education":"Any graduate; through competitive exams (UPSC)",
+    "salary":{"entry":"Government pay scales","mid":"Promotion scales","senior":"High within govt scales","india":"Based on pay commission"},
+    "careerGrowth":"High within government hierarchy",
+    "industryDemand":"Selective",
+    "difficulty":"Very High (competitive exams & service demands)",
+    "futureTrends":["E-governance","Data-driven policy"],
+    "jobTitles":["IAS Officer","IPS Officer","IRS Officer"],
+    "bestFor":["Public service oriented","Resilient leaders"],
+    "roadmap":{"step1":"Prepare for UPSC/entrance","step2":"Clear prelims & mains","step3":"Training & deputation","step4":"Serve across administrative roles"}
+  },
+
+  "Police Officer": {
+    "summary":"Maintains law and order, prevents crime, and serves the public.",
+    "responsibilities":["Patrol","Investigations","Enforce law","Public safety"],
+    "dayInLife":["Patrols","Investigations","Community interaction"],
+    "technicalSkills":["Law enforcement basics","Report writing"],
+    "softSkills":["Discipline","Decision making"],
+    "tools":["Communication gear","Investigation tools"],
+    "education":"Police academy training after recruitment",
+    "salary":{"entry":"₹2-6 LPA","mid":"₹6-12 LPA","senior":"₹12-30 LPA","india":"₹2-30 LPA","global":"Varies"},
+    "careerGrowth":"Promotions within police hierarchy",
+    "industryDemand":"Essential public service",
+    "difficulty":"High (physically and mentally demanding)",
+    "futureTrends":["Community policing","Forensics & cybercrime focus"],
+    "jobTitles":["Constable","Inspector","Superintendent"],
+    "bestFor":["Service-oriented","Physically fit"],
+    "roadmap":{"step1":"Pass recruitment & training","step2":"Gain field experience","step3":"Specialize (cyber/forensics)","step4":"Move to leadership roles"}
+  },
+
+  "Social Worker": {
+    "summary":"Supports vulnerable populations through services, advocacy, and community programs.",
+    "responsibilities":["Counsel clients","Coordinate services","Advocate for rights","Run programs"],
+    "dayInLife":["Client meetings","Case management","Community outreach"],
+    "technicalSkills":["Case management","Knowledge of social systems"],
+    "softSkills":["Empathy","Advocacy","Communication"],
+    "tools":["Case management systems","Community resources"],
+    "education":"BSW/MSW or related social sciences",
+    "salary":{"entry":"₹2-4 LPA","mid":"₹4-10 LPA","senior":"₹10-25 LPA","india":"₹2-25 LPA","global":"$20k-$70k"},
+    "careerGrowth":"NGO leadership, policy roles, community program head",
+    "industryDemand":"Steady",
+    "difficulty":"Moderate",
+    "futureTrends":["Community-led programs","Evidence-based interventions"],
+    "jobTitles":["Social Worker","Community Coordinator","Program Manager"],
+    "bestFor":["Compassionate people","Advocates for social change"],
+    "roadmap":{"step1":"Study social work","step2":"Field internships","step3":"Work in NGOs/government","step4":"Lead programs or policy initiatives"}
+  },
+  "Robotics Engineer": {
+    "summary": "Robotics Engineers design, build, test, and maintain robotic systems used in industries, automation, and research.",
+    "responsibilities": [
+      "Design mechanical and electronic components for robots",
+      "Develop robot control algorithms",
+      "Test and debug robotic systems",
+      "Collaborate with AI, mechanical, and electronics teams"
+    ],
+    "dayInLife": [
+      "Writing robotics algorithms",
+      "Testing robotic movements",
+      "Fixing hardware/software issues",
+      "Working with multidisciplinary engineering teams"
+    ],
+    "technicalSkills": ["C++", "Python", "ROS", "Embedded Systems", "Control Systems"],
+    "softSkills": ["Analytical thinking", "Problem-solving", "Team collaboration"],
+    "tools": ["ROS", "Gazebo", "SolidWorks", "MATLAB"],
+    "education": "Bachelor’s in Robotics, Mechanical, Electronics, or related fields",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹20–35 LPA",
+      "india": "₹4–35 LPA",
+      "global": "$70,000–$140,000"
+    },
+    "careerGrowth": "High, due to rapid automation",
+    "industryDemand": "Strong",
+    "difficulty": "High",
+    "futureTrends": [
+      "Humanoid robots",
+      "AI-driven automation",
+      "Medical and surgical robots"
+    ],
+    "jobTitles": [
+      "Robotics Engineer",
+      "Automation Engineer",
+      "Mechatronics Engineer",
+      "Control Systems Engineer"
+    ],
+    "bestFor": ["Problem-solvers", "Engineering-oriented thinkers", "Tech enthusiasts"],
+    "roadmap": {
+      "step1": "Learn physics, math, coding basics",
+      "step2": "Get degree in robotics/mechanical/electronics",
+      "step3": "Master programming + embedded systems",
+      "step4": "Build robotics projects and internships"
+    }
+  },
+
+  "Embedded Systems Engineer": {
+    "summary": "Embedded Engineers build hardware-software integrated systems used in IoT, hardware devices, and electronics.",
+    "responsibilities": [
+      "Develop firmware for embedded devices",
+      "Work with microcontrollers and IoT hardware",
+      "Optimize system performance",
+      "Debug embedded applications"
+    ],
+    "dayInLife": [
+      "Writing C/C++ firmware",
+      "Testing circuits",
+      "Debugging microcontroller behavior"
+    ],
+    "technicalSkills": ["C", "C++", "Embedded C", "RTOS", "Microcontrollers"],
+    "softSkills": ["Patience", "Attention to detail"],
+    "tools": ["Keil uVision", "STM32CubeIDE", "Oscilloscope"],
+    "education": "Electronics/Computer Engineering degree",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$60,000–$120,000"
+    },
+    "careerGrowth": "Strong due to IoT explosion",
+    "industryDemand": "High",
+    "difficulty": "High",
+    "futureTrends": ["IoT", "Automotive ECUs", "Smart devices"],
+    "jobTitles": ["Embedded Engineer", "Firmware Engineer"],
+    "bestFor": ["Hardware lovers", "System-level thinkers"],
+    "roadmap": {
+      "step1": "Master C programming",
+      "step2": "Learn microcontrollers",
+      "step3": "Build IoT projects"
+    }
+  },
+
+  "Hardware Engineer": {
+    "summary": "Hardware Engineers design and test physical computing components like chips, processors, and circuit boards.",
+    "responsibilities": [
+      "Design circuit boards",
+      "Test electronic components",
+      "Work with semiconductor teams"
+    ],
+    "dayInLife": ["PCB designing", "Component testing"],
+    "technicalSkills": ["Electronics", "Circuit Design", "VHDL"],
+    "softSkills": ["Precision", "Analytical mindset"],
+    "tools": ["Altium Designer", "OrCAD"],
+    "education": "Electronics Engineering degree",
+    "salary": {
+      "entry": "₹3–6 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–30 LPA",
+      "india": "₹3–30 LPA",
+      "global": "$70,000–$150,000"
+    },
+    "careerGrowth": "Strong in semiconductor industry",
+    "industryDemand": "High",
+    "difficulty": "High",
+    "futureTrends": ["Chip miniaturization", "AI chips"],
+    "jobTitles": ["Hardware Engineer", "PCB Designer"],
+    "bestFor": ["Electronics lovers"],
+    "roadmap": {
+      "step1": "Learn electronics",
+      "step2": "Practice PCB design tools"
+    }
+  },
+
+  "Network Engineer": {
+    "summary": "Network Engineers manage, configure, and secure network systems in organizations.",
+    "responsibilities": [
+      "Configure routers & switches",
+      "Monitor network security",
+      "Optimize network performance"
+    ],
+    "dayInLife": ["Troubleshooting network issues", "Configuring devices"],
+    "technicalSkills": ["Networking", "CCNA", "Firewall mgmt"],
+    "softSkills": ["Critical thinking"],
+    "tools": ["Cisco Packet Tracer"],
+    "education": "CS/IT degree",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$60,000–$110,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "Good",
+    "difficulty": "Medium",
+    "futureTrends": ["SDN", "Cloud networking"],
+    "jobTitles": ["Network Engineer"],
+    "bestFor": ["Logical thinkers"],
+    "roadmap": {
+      "step1": "Learn networking basics",
+      "step2": "Get CCNA"
+    }
+  },
+
+  "Systems Administrator": {
+    "summary": "SysAdmins manage servers, operating systems, and enterprise IT infrastructure.",
+    "responsibilities": ["Server setup", "Monitoring systems", "Troubleshooting"],
+    "dayInLife": ["Fixing system issues"],
+    "technicalSkills": ["Linux", "Windows Server"],
+    "softSkills": ["Problem-solving"],
+    "tools": ["VMware", "Docker"],
+    "education": "IT/CS",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–22 LPA",
+      "india": "₹3–22 LPA",
+      "global": "$55,000–$110,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "Moderate",
+    "difficulty": "Medium",
+    "futureTrends": ["Cloud migration"],
+    "jobTitles": ["SysAdmin"],
+    "bestFor": ["Hands-on learners"],
+    "roadmap": {
+      "step1": "Learn Linux",
+      "step2": "Practice server management"
+    }
+  },
+
+  "Data Engineer": {
+    "summary": "Data Engineers build pipelines that move, clean, and transform data for analytics and AI.",
+    "responsibilities": ["Build ETL pipelines", "Maintain databases"],
+    "dayInLife": ["Writing SQL", "Managing data flows"],
+    "technicalSkills": ["SQL", "Python", "Spark"],
+    "softSkills": ["Attention to detail"],
+    "tools": ["Airflow", "Snowflake"],
+    "education": "CS/IT",
+    "salary": {
+      "entry": "₹5–8 LPA",
+      "mid": "₹12–20 LPA",
+      "senior": "₹25–40 LPA",
+      "india": "₹5–40 LPA",
+      "global": "$90,000–$160,000"
+    },
+    "careerGrowth": "Very high",
+    "industryDemand": "Huge",
+    "difficulty": "High",
+    "futureTrends": ["Real-time pipelines"],
+    "jobTitles": ["Data Engineer"],
+    "bestFor": ["Data lovers"],
+    "roadmap": {
+      "step1": "Learn SQL",
+      "step2": "Learn Python",
+      "step3": "Learn Spark"
+    }
+  },
+
+  "Big Data Engineer": {
+    "summary": "Big Data Engineers process massive datasets for large-scale analytics.",
+    "responsibilities": ["Handle huge datasets", "Optimize data pipelines"],
+    "dayInLife": ["Working with distributed systems"],
+    "technicalSkills": ["Hadoop", "Spark"],
+    "softSkills": ["Problem solving"],
+    "tools": ["Kafka"],
+    "education": "CS/IT",
+    "salary": {
+      "entry": "₹6–10 LPA",
+      "mid": "₹15–25 LPA",
+      "senior": "₹30–45 LLA",
+      "india": "₹6–45 LPA",
+      "global": "$100,000–$170,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "High",
+    "difficulty": "High",
+    "futureTrends": ["Real-time analytics"],
+    "jobTitles": ["Big Data Engineer"],
+    "bestFor": ["Big-data thinkers"],
+    "roadmap": {
+      "step1": "Learn Hadoop & Spark",
+      "step2": "Build data pipelines"
+    }
+  },
+
+  "AR/VR Developer": {
+    "summary": "AR/VR Developers create immersive 3D experiences for gaming, apps, and simulations.",
+    "responsibilities": ["Build AR/VR scenes", "Develop immersive interactions"],
+    "dayInLife": ["Working with game engines"],
+    "technicalSkills": ["Unity", "C#", "3D modeling"],
+    "softSkills": ["Creativity"],
+    "tools": ["Unity", "Blender"],
+    "education": "CS or Design",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–30 LPA",
+      "india": "₹4–30 LPA",
+      "global": "$70,000–$140,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Growing",
+    "difficulty": "Medium",
+    "futureTrends": ["Metaverse"],
+    "jobTitles": ["AR Developer", "VR Developer"],
+    "bestFor": ["Creative tech minds"],
+    "roadmap": {
+      "step1": "Learn Unity",
+      "step2": "Build AR/VR apps"
+    }
+  },
+
+  "Computer Vision Engineer": {
+    "summary": "Computer Vision Engineers build AI systems that understand images and videos.",
+    "responsibilities": ["Build vision models", "Train AI models"],
+    "dayInLife": ["Working with ML datasets"],
+    "technicalSkills": ["Python", "OpenCV"],
+    "softSkills": ["Logic"],
+    "tools": ["TensorFlow"],
+    "education": "AI/ML/CS",
+    "salary": {
+      "entry": "₹6–10 LPA",
+      "mid": "₹15–25 LPA",
+      "senior": "₹30–45 LPA",
+      "india": "₹6–45 LPA",
+      "global": "$110,000–$180,000"
+    },
+    "careerGrowth": "Huge",
+    "industryDemand": "High",
+    "difficulty": "High",
+    "futureTrends": ["Autonomous vehicles"],
+    "jobTitles": ["CV Engineer"],
+    "bestFor": ["AI lovers"],
+    "roadmap": {
+      "step1": "Learn Python",
+      "step2": "Learn OpenCV"
+    }
+  },
+
+  
+  "Illustrator": {
+    "summary": "Illustrators create visual artwork for books, branding, media, digital products, and creative storytelling.",
+    "responsibilities": [
+      "Create original illustrations",
+      "Design book covers, posters, and digital artwork",
+      "Collaborate with authors, brands, and art directors"
+    ],
+    "dayInLife": [
+      "Sketching concepts",
+      "Digital painting",
+      "Revising artwork based on feedback"
+    ],
+    "technicalSkills": ["Digital Illustration", "Adobe Illustrator", "Procreate", "Sketching"],
+    "softSkills": ["Creativity", "Attention to detail", "Storytelling"],
+    "tools": ["Adobe Illustrator", "Photoshop", "Procreate"],
+    "education": "Bachelor in Fine Arts, Design, or self-taught portfolio",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–8 LPA",
+      "senior": "₹10–18 LPA",
+      "india": "₹2–18 LPA",
+      "global": "$40,000–$90,000"
+    },
+    "careerGrowth": "High with digital media expansion",
+    "industryDemand": "Growing",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-assisted illustration", "NFT artwork"],
+    "jobTitles": ["Illustrator", "Digital Artist", "Concept Artist"],
+    "bestFor": ["Creative thinkers", "Visual storytellers"],
+    "roadmap": {
+      "step1": "Learn drawing fundamentals",
+      "step2": "Master digital tools",
+      "step3": "Build portfolio",
+      "step4": "Freelance or join a studio"
+    }
+  },
+
+  "Character Designer": {
+    "summary": "Character Designers create unique characters for animation, games, films, and storytelling industries.",
+    "responsibilities": [
+      "Design character appearance and personality",
+      "Create turnarounds and pose sheets",
+      "Work with animators and directors"
+    ],
+    "dayInLife": [
+      "Sketching characters",
+      "Refining character expressions",
+      "Working with story teams"
+    ],
+    "technicalSkills": ["Sketching", "Digital Art", "Anatomy Knowledge"],
+    "softSkills": ["Creativity", "Imagination"],
+    "tools": ["Photoshop", "Clip Studio Paint"],
+    "education": "Fine Arts/Animation degree (optional but helpful)",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹7–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$50,000–$120,000"
+    },
+    "careerGrowth": "High with gaming & animation boom",
+    "industryDemand": "Strong",
+    "difficulty": "High",
+    "futureTrends": ["3D character design", "AI character generation"],
+    "jobTitles": ["Character Designer", "Concept Artist"],
+    "bestFor": ["Artists", "Creative minds"],
+    "roadmap": {
+      "step1": "Practice anatomy & character concepts",
+      "step2": "Learn digital tools",
+      "step3": "Create character sheets",
+      "step4": "Build portfolio"
+    }
+  },
+
+  "3D Artist": {
+    "summary": "3D Artists create models, environments, textures, and animations for games, films, and simulations.",
+    "responsibilities": [
+      "Create 3D models and textures",
+      "Work with animators",
+      "Optimize models for performance"
+    ],
+    "dayInLife": ["3D sculpting", "Rendering scenes"],
+    "technicalSkills": ["Blender", "Maya", "ZBrush"],
+    "softSkills": ["Creativity", "Patience"],
+    "tools": ["Blender", "Maya", "Substance Painter"],
+    "education": "Animation/Design degree or strong portfolio",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹8–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$60,000–$130,000"
+    },
+    "careerGrowth": "High in gaming & VFX",
+    "industryDemand": "High",
+    "difficulty": "High",
+    "futureTrends": ["Real-time 3D", "Metaverse assets"],
+    "jobTitles": ["3D Artist", "3D Modeler"],
+    "bestFor": ["Creative and technical minds"],
+    "roadmap": {
+      "step1": "Learn 3D tools",
+      "step2": "Practice sculpting",
+      "step3": "Build demo reels"
+    }
+  },
+
+  "Sound Designer": {
+    "summary": "Sound Designers create audio effects, ambient sounds, and soundscapes for films, games, and media.",
+    "responsibilities": [
+      "Record and edit sound",
+      "Design sound effects",
+      "Enhance audio experience"
+    ],
+    "dayInLife": ["Editing audio", "Syncing sound with visuals"],
+    "technicalSkills": ["Audio Editing", "Mixing", "Foley"],
+    "softSkills": ["Attention to detail", "Creativity"],
+    "tools": ["Audition", "Pro Tools"],
+    "education": "Sound engineering degree or certified training",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹2–20 LPA",
+      "global": "$40,000–$95,000"
+    },
+    "careerGrowth": "Growing with gaming & OTT",
+    "industryDemand": "Moderate",
+    "difficulty": "Medium",
+    "futureTrends": ["3D audio", "Spatial sound"],
+    "jobTitles": ["Sound Designer", "Audio Engineer"],
+    "bestFor": ["Music lovers"],
+    "roadmap": {
+      "step1": "Learn sound fundamentals",
+      "step2": "Master editing software",
+      "step3": "Build sample library"
+    }
+  },
+
+  "Music Producer": {
+    "summary": "Music Producers create, arrange, mix, and produce music tracks for films, artists, and digital media.",
+    "responsibilities": [
+      "Compose and arrange music",
+      "Mix and master tracks",
+      "Collaborate with singers and directors"
+    ],
+    "dayInLife": ["Recording", "Mixing sessions"],
+    "technicalSkills": ["DAW operation", "Music theory"],
+    "softSkills": ["Creativity", "Teamwork"],
+    "tools": ["FL Studio", "Logic Pro", "Ableton"],
+    "education": "Music production certification or self-taught",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–10 LPA",
+      "senior": "₹12–30 LPA",
+      "india": "₹2–30 LPA",
+      "global": "$45,000–$110,000"
+    },
+    "careerGrowth": "High in digital music industry",
+    "industryDemand": "Growing",
+    "difficulty": "Medium",
+    "futureTrends": ["AI music tools"],
+    "jobTitles": ["Music Producer", "Composer"],
+    "bestFor": ["Musicians", "Creative thinkers"],
+    "roadmap": {
+      "step1": "Learn DAW",
+      "step2": "Practice mixing",
+      "step3": "Release sample tracks"
+    }
+  },
+
+  "Voice-over Artist": {
+    "summary": "Voice-over Artists lend voices for advertisements, audiobooks, films, and animations.",
+    "responsibilities": [
+      "Record voice lines",
+      "Perform character voices",
+      "Edit audio recordings"
+    ],
+    "dayInLife": ["Voice recording", "Script practice"],
+    "technicalSkills": ["Voice modulation", "Mic technique"],
+    "softSkills": ["Clarity", "Expression"],
+    "tools": ["Audacity", "Adobe Audition"],
+    "education": "No formal degree needed",
+    "salary": {
+      "entry": "₹1–3 LPA",
+      "mid": "₹4–8 LPA",
+      "senior": "₹10–20 LPA",
+      "india": "₹1–20 LPA",
+      "global": "$20,000–$80,000"
+    },
+    "careerGrowth": "Freelance opportunities booming",
+    "industryDemand": "High",
+    "difficulty": "Low",
+    "futureTrends": ["AI voice clones"],
+    "jobTitles": ["Voice Actor"],
+    "bestFor": ["Good speakers"],
+    "roadmap": {
+      "step1": "Practice voice control",
+      "step2": "Build demo reel"
+    }
+  },
+
+  "Creative Director": {
+    "summary": "Creative Directors oversee visual branding, marketing campaigns, and creative vision for companies.",
+    "responsibilities": [
+      "Lead creative teams",
+      "Develop brand visual strategy",
+      "Review design & marketing assets"
+    ],
+    "dayInLife": ["Team meetings", "Concept development"],
+    "technicalSkills": ["Design understanding", "Branding"],
+    "softSkills": ["Leadership", "Communication"],
+    "tools": ["Adobe Suite"],
+    "education": "Design, Marketing, or related fields",
+    "salary": {
+      "entry": "₹8–12 LPA",
+      "mid": "₹15–25 LPA",
+      "senior": "₹30–60 LPA",
+      "india": "₹8–60 LPA",
+      "global": "$90,000–$200,000"
+    },
+    "careerGrowth": "Very high",
+    "industryDemand": "Strong",
+    "difficulty": "High",
+    "futureTrends": ["AI-driven campaigns"],
+    "jobTitles": ["Creative Lead"],
+    "bestFor": ["Strategic thinkers"],
+    "roadmap": {
+      "step1": "Work in design/marketing",
+      "step2": "Lead creative projects"
+    }
+  },
+
+  "Brand Strategist": {
+    "summary": "Brand Strategists develop positioning, identity, and communication strategies for brands.",
+    "responsibilities": [
+      "Build brand identity",
+      "Analyze audience behavior",
+      "Craft marketing strategies"
+    ],
+    "dayInLife": ["Research", "Strategy planning"],
+    "technicalSkills": ["Branding", "Market research"],
+    "softSkills": ["Communication", "Analytical thinking"],
+    "tools": ["Figma", "Analytics tools"],
+    "education": "MBA/Marketing",
+    "salary": {
+      "entry": "₹4–7 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–30 LPA",
+      "india": "₹4–30 LPA",
+      "global": "$60,000–$140,000"
+    },
+    "careerGrowth": "Very strong",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-driven insights"],
+    "jobTitles": ["Brand Strategist"],
+    "bestFor": ["Creative & analytical minds"],
+    "roadmap": {
+      "step1": "Learn marketing principles",
+      "step2": "Work on branding campaigns"
+    }
+  },
+
+  "Fashion Stylist": {
+    "summary": "Fashion Stylists plan outfits, looks, and aesthetics for individuals, celebrities, and photoshoots.",
+    "responsibilities": [
+      "Curate outfits",
+      "Collaborate with photographers",
+      "Understand fashion trends"
+    ],
+    "dayInLife": ["Selecting outfits", "Client styling"],
+    "technicalSkills": ["Fashion knowledge"],
+    "softSkills": ["Creativity"],
+    "tools": ["Pinterest", "Fashion apps"],
+    "education": "Fashion styling courses",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹2–25 LPA",
+      "global": "$40,000–$100,000"
+    },
+    "careerGrowth": "Moderate",
+    "industryDemand": "Good",
+    "difficulty": "Medium",
+    "futureTrends": ["Digital styling"],
+    "jobTitles": ["Stylist"],
+    "bestFor": ["Fashion lovers"],
+    "roadmap": {
+      "step1": "Learn styling",
+      "step2": "Assist fashion shoots"
+    }
+  },
+
+  "Makeup Artist": {
+    "summary": "Makeup Artists create beauty and character looks for weddings, media, film, and fashion.",
+    "responsibilities": [
+      "Apply makeup based on client needs",
+      "Create looks for shoots",
+      "Maintain hygiene standards"
+    ],
+    "dayInLife": ["Makeup sessions", "Product testing"],
+    "technicalSkills": ["Makeup skills"],
+    "softSkills": ["Communication"],
+    "tools": ["Makeup kits"],
+    "education": "Makeup courses",
+    "salary": {
+      "entry": "₹2–3 LPA",
+      "mid": "₹5–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹2–20 LPA",
+      "global": "$30,000–$80,000"
+    },
+    "careerGrowth": "High in freelance",
+    "industryDemand": "High",
+    "difficulty": "Low",
+    "futureTrends": ["SFX makeup"],
+    "jobTitles": ["Makeup Artist"],
+    "bestFor": ["Creative individuals"],
+    "roadmap": {
+      "step1": "Learn makeup techniques",
+      "step2": "Build client base"
+    }
+  },
+  
+  "Investment Banker": {
+    "summary": "Investment Bankers help companies raise capital, manage mergers and acquisitions, and provide financial advisory services.",
+    "responsibilities": [
+      "Analyze financial markets",
+      "Prepare investment reports and valuations",
+      "Assist in mergers and acquisitions",
+      "Raise funds for corporations and governments"
+    ],
+    "dayInLife": [
+      "Creating financial models",
+      "Meeting clients",
+      "Pitching investment opportunities"
+    ],
+    "technicalSkills": ["Financial modeling", "Valuation", "Excel", "Corporate finance"],
+    "softSkills": ["Communication", "Negotiation", "Analytical thinking"],
+    "tools": ["Excel", "Bloomberg Terminal", "PowerPoint"],
+    "education": "MBA in Finance or CFA preferred",
+    "salary": {
+      "entry": "₹8–12 LPA",
+      "mid": "₹15–25 LPA",
+      "senior": "₹30–60 LPA",
+      "india": "₹8–60 LPA",
+      "global": "$100,000–$300,000"
+    },
+    "careerGrowth": "Very high in finance industry",
+    "industryDemand": "High",
+    "difficulty": "Very high",
+    "futureTrends": [
+      "AI-driven trading",
+      "Cross-border M&A growth"
+    ],
+    "jobTitles": ["Investment Banker", "Financial Analyst"],
+    "bestFor": ["Numbers-driven individuals", "High-pressure performers"],
+    "roadmap": {
+      "step1": "Learn finance fundamentals",
+      "step2": "Get MBA/CFA",
+      "step3": "Intern in IB firms"
+    }
+  },
+
+  "Stock Market Analyst": {
+    "summary": "Stock Market Analysts study financial markets, track stock performance, and guide investment decisions.",
+    "responsibilities": [
+      "Track stock market trends",
+      "Prepare equity research reports",
+      "Analyze company financials"
+    ],
+    "dayInLife": [
+      "Reviewing share price movements",
+      "Analyzing quarterly reports"
+    ],
+    "technicalSkills": ["Technical analysis", "Fundamental analysis"],
+    "softSkills": ["Decision-making", "Critical thinking"],
+    "tools": ["TradingView", "Bloomberg", "Excel"],
+    "education": "Finance degree or NISM certification",
+    "salary": {
+      "entry": "₹3–6 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–30 LPA",
+      "india": "₹3–30 LPA",
+      "global": "$60,000–$120,000"
+    },
+    "careerGrowth": "High with fintech growth",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["Algorithmic trading", "Fintech analytics"],
+    "jobTitles": ["Equity Analyst", "Stock Analyst"],
+    "bestFor": ["Market watchers"],
+    "roadmap": {
+      "step1": "Learn stock market basics",
+      "step2": "Master technical/fundamental analysis"
+    }
+  },
+
+  "Financial Planner": {
+    "summary": "Financial Planners help individuals manage finances, investments, insurance, and long-term wealth plans.",
+    "responsibilities": [
+      "Advise clients on savings and investments",
+      "Create retirement plans",
+      "Recommend insurance products"
+    ],
+    "dayInLife": ["Client meetings", "Financial calculations"],
+    "technicalSkills": ["Portfolio planning", "Tax knowledge"],
+    "softSkills": ["Communication", "Empathy"],
+    "tools": ["Excel", "Financial planning software"],
+    "education": "Finance degree or CFP certification",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$50,000–$120,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["Digital wealth tools"],
+    "jobTitles": ["Financial Advisor"],
+    "bestFor": ["Client-focused people"],
+    "roadmap": {
+      "step1": "Learn finance basics",
+      "step2": "Get CFP certification"
+    }
+  },
+
+  "Risk Analyst": {
+    "summary": "Risk Analysts identify financial, operational, and strategic risks and create plans to minimize them.",
+    "responsibilities": [
+      "Analyze risk exposure",
+      "Run financial risk models",
+      "Prepare risk reports"
+    ],
+    "dayInLife": ["Data analysis", "Risk forecasting"],
+    "technicalSkills": ["Statistics", "Risk modeling"],
+    "softSkills": ["Critical thinking", "Observation"],
+    "tools": ["Python", "Excel", "Risk software"],
+    "education": "Finance/Statistics",
+    "salary": {
+      "entry": "₹4–7 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–30 LPA",
+      "india": "₹4–30 LPA",
+      "global": "$70,000–$130,000"
+    },
+    "careerGrowth": "Strong in finance",
+    "industryDemand": "Increasing",
+    "difficulty": "Medium",
+    "futureTrends": ["AI risk modeling"],
+    "jobTitles": ["Risk Analyst"],
+    "bestFor": ["Detail-oriented thinkers"],
+    "roadmap": {
+      "step1": "Learn statistics",
+      "step2": "Master risk tools"
+    }
+  },
+
+  "Compliance Officer": {
+    "summary": "Compliance Officers ensure companies follow laws, regulations, and ethical standards.",
+    "responsibilities": [
+      "Monitor policies & regulations",
+      "Audit internal processes",
+      "Prepare compliance reports"
+    ],
+    "dayInLife": ["Reviewing regulations"],
+    "technicalSkills": ["Legal understanding", "Documentation"],
+    "softSkills": ["Integrity", "Communication"],
+    "tools": ["Compliance software"],
+    "education": "Law/Management",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹8–14 LPA",
+      "senior": "₹18–28 LPA",
+      "india": "₹4–28 LPA",
+      "global": "$60,000–$120,000"
+    },
+    "careerGrowth": "Increasing due to corporate laws",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["AI compliance checks"],
+    "jobTitles": ["Compliance Manager"],
+    "bestFor": ["Ethical individuals"],
+    "roadmap": {
+      "step1": "Learn corporate laws",
+      "step2": "Work in audit/compliance"
+    }
+  },
+
+  "Supply Chain Manager": {
+    "summary": "Supply Chain Managers oversee product flow from manufacturing to delivery, ensuring efficiency and cost optimization.",
+    "responsibilities": [
+      "Optimize supply chain operations",
+      "Coordinate logistics and inventory",
+      "Evaluate suppliers"
+    ],
+    "dayInLife": ["Inventory checks", "Vendor calls"],
+    "technicalSkills": ["Logistics", "Data analysis"],
+    "softSkills": ["Leadership", "Problem-solving"],
+    "tools": ["SAP", "ERP systems"],
+    "education": "MBA Operations or Supply Chain",
+    "salary": {
+      "entry": "₹5–8 LPA",
+      "mid": "₹10–18 LPA",
+      "senior": "₹20–35 LPA",
+      "india": "₹5–35 LPA",
+      "global": "$70,000–$150,000"
+    },
+    "careerGrowth": "Very high",
+    "industryDemand": "Huge",
+    "difficulty": "High",
+    "futureTrends": ["Automation", "AI forecasting"],
+    "jobTitles": ["SCM Manager"],
+    "bestFor": ["Strategic planners"],
+    "roadmap": {
+      "step1": "Learn logistics",
+      "step2": "Get SCM certification"
+    }
+  },
+
+  "Logistics Manager": {
+    "summary": "Logistics Managers oversee the movement, delivery, and storage of goods in the supply chain.",
+    "responsibilities": [
+      "Coordinate shipments",
+      "Monitor transportation efficiency",
+      "Resolve logistical issues"
+    ],
+    "dayInLife": ["Shipment tracking", "Vendor coordination"],
+    "technicalSkills": ["Logistics planning"],
+    "softSkills": ["Communication"],
+    "tools": ["TMS Software"],
+    "education": "Operations/Logistics",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$50,000–$100,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["Robotic warehouses"],
+    "jobTitles": ["Logistics Manager"],
+    "bestFor": ["Organized individuals"],
+    "roadmap": {
+      "step1": "Learn logistics basics",
+      "step2": "Intern in logistics firm"
+    }
+  },
+
+  "Procurement Manager": {
+    "summary": "Procurement Managers handle purchasing, vendor negotiations, and cost optimization for organizations.",
+    "responsibilities": [
+      "Source vendors",
+      "Negotiate contracts",
+      "Monitor procurement KPIs"
+    ],
+    "dayInLife": ["Vendor negotiations", "Price analysis"],
+    "technicalSkills": ["Negotiation", "Cost analysis"],
+    "softSkills": ["Communication", "Problem-solving"],
+    "tools": ["SAP", "Oracle"],
+    "education": "MBA or Supply Chain degree",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹8–14 LPA",
+      "senior": "₹18–28 LPA",
+      "india": "₹4–28 LPA",
+      "global": "$60,000–$120,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Strong",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-based vendor evaluation"],
+    "jobTitles": ["Procurement Manager"],
+    "bestFor": ["Negotiators"],
+    "roadmap": {
+      "step1": "Learn procurement",
+      "step2": "Get SCM certification"
+    }
+  },
+
+  "Customer Success Manager": {
+    "summary": "Customer Success Managers work with clients to ensure product adoption, satisfaction, and long-term retention.",
+    "responsibilities": [
+      "Onboard clients",
+      "Provide product training",
+      "Solve customer issues",
+      "Identify upsell opportunities"
+    ],
+    "dayInLife": ["Client calls", "Training sessions"],
+    "technicalSkills": ["CRM tools", "Analytics"],
+    "softSkills": ["Communication", "Empathy"],
+    "tools": ["HubSpot", "Zendesk"],
+    "education": "Any graduates (communication-focused)",
+    "salary": {
+      "entry": "₹3–6 LPA",
+      "mid": "₹7–12 LPA",
+      "senior": "₹15–22 LPA",
+      "india": "₹3–22 LPA",
+      "global": "$50,000–$100,000"
+    },
+    "careerGrowth": "Very high in SaaS",
+    "industryDemand": "Huge",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-driven customer insights"],
+    "jobTitles": ["CSM", "Customer Success Lead"],
+    "bestFor": ["People-oriented professionals"],
+    "roadmap": {
+      "step1": "Learn communication skills",
+      "step2": "Master CRM tools"
+    }
+  },
+
+  "QA Manager": {
+    "summary": "Quality Assurance Managers ensure products and services meet quality standards before release.",
+    "responsibilities": [
+      "Develop QA strategies",
+      "Manage testing teams",
+      "Run test cycles"
+    ],
+    "dayInLife": ["Test planning", "Bug review meetings"],
+    "technicalSkills": ["Testing", "Automation tools"],
+    "softSkills": ["Leadership", "Organization"],
+    "tools": ["Selenium", "Jira"],
+    "education": "CS/IT",
+    "salary": {
+      "entry": "₹5–7 LPA",
+      "mid": "₹10–18 LPA",
+      "senior": "₹20–30 LPA",
+      "india": "₹5–30 LPA",
+      "global": "$70,000–$130,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Strong",
+    "difficulty": "Medium",
+    "futureTrends": ["AI testing"],
+    "jobTitles": ["QA Manager"],
+    "bestFor": ["Detail-oriented thinkers"],
+    "roadmap": {
+      "step1": "Learn manual & automation testing",
+      "step2": "Work on test frameworks"
+    }
+  },
+
+ 
+  "Radiologist Technician": {
+    "summary": "Radiology Technicians operate imaging equipment like X-rays, CT scans, and MRIs to assist doctors in diagnosing medical conditions.",
+    "responsibilities": [
+      "Operate X-ray, CT, and MRI machines",
+      "Ensure patient safety during imaging",
+      "Prepare diagnostic imaging reports",
+      "Assist radiologists in image analysis"
+    ],
+    "dayInLife": [
+      "Setting up imaging equipment",
+      "Positioning patients",
+      "Capturing diagnostic images"
+    ],
+    "technicalSkills": ["Medical imaging", "Anatomy knowledge", "Equipment handling"],
+    "softSkills": ["Patience", "Communication", "Empathy"],
+    "tools": ["X-ray machines", "MRI scanners", "CT scanners"],
+    "education": "Diploma/BSc in Radiology or Medical Imaging",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–7 LPA",
+      "senior": "₹8–12 LPA",
+      "india": "₹2–12 LPA",
+      "global": "$40,000–$70,000"
+    },
+    "careerGrowth": "High due to modern medical imaging demand",
+    "industryDemand": "Very high",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-assisted imaging", "Portable radiology equipment"],
+    "jobTitles": ["Radiographer", "Radiology Technician"],
+    "bestFor": ["Detail-oriented individuals", "Healthcare enthusiasts"],
+    "roadmap": {
+      "step1": "Complete radiology degree",
+      "step2": "Intern under radiologist",
+      "step3": "Get certified in imaging procedures"
+    }
+  },
+
+  "Occupational Therapist": {
+    "summary": "Occupational Therapists help patients regain physical and mental abilities needed to perform daily activities.",
+    "responsibilities": [
+      "Assess patient needs",
+      "Develop therapy plans",
+      "Assist with physical rehabilitation",
+      "Help patients improve motor skills"
+    ],
+    "dayInLife": [
+      "Conducting therapy sessions",
+      "Designing rehab plans"
+    ],
+    "technicalSkills": ["Rehabilitation techniques", "Anatomy knowledge"],
+    "softSkills": ["Empathy", "Patience", "Communication"],
+    "tools": ["Therapy equipment", "Exercise tools"],
+    "education": "Bachelor or Master in Occupational Therapy (BOT/MOT)",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–18 LPA",
+      "india": "₹3–18 LPA",
+      "global": "$60,000–$100,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Growing",
+    "difficulty": "Medium",
+    "futureTrends": ["Virtual rehab therapy"],
+    "jobTitles": ["OT Specialist"],
+    "bestFor": ["Compassionate individuals"],
+    "roadmap": {
+      "step1": "Complete OT degree",
+      "step2": "Gain hospital experience"
+    }
+  },
+
+  "Speech Therapist": {
+    "summary": "Speech Therapists diagnose and treat communication disorders, speech delays, and language impairments.",
+    "responsibilities": [
+      "Assess speech/language issues",
+      "Provide therapy for stuttering and speech delay",
+      "Maintain progress reports"
+    ],
+    "dayInLife": ["Conducting speech sessions", "Evaluating patient progress"],
+    "technicalSkills": ["Speech therapy techniques", "Child psychology"],
+    "softSkills": ["Patience", "Active listening"],
+    "tools": ["Speech therapy software"],
+    "education": "Bachelor/Master in Audiology or Speech-Language Pathology",
+    "salary": {
+      "entry": "₹3–4 LPA",
+      "mid": "₹5–8 LPA",
+      "senior": "₹10–15 LPA",
+      "india": "₹3–15 LPA",
+      "global": "$50,000–$90,000"
+    },
+    "careerGrowth": "High with rising therapy awareness",
+    "industryDemand": "Strong",
+    "difficulty": "Medium",
+    "futureTrends": ["Digital speech therapy tools"],
+    "jobTitles": ["Speech-Language Pathologist"],
+    "bestFor": ["Patient and empathetic people"],
+    "roadmap": {
+      "step1": "Get required degree",
+      "step2": "Practice at clinics or schools"
+    }
+  },
+
+  "Medical Coder": {
+    "summary": "Medical Coders translate medical diagnoses and procedures into standardized billing codes for hospitals and insurance.",
+    "responsibilities": [
+      "Review patient records",
+      "Assign ICD/CPT codes",
+      "Ensure billing accuracy"
+    ],
+    "dayInLife": ["Reviewing patient charts", "Coding diagnoses"],
+    "technicalSkills": ["ICD-10, CPT coding", "Medical terminology"],
+    "softSkills": ["Accuracy", "Attention to detail"],
+    "tools": ["Medical coding software"],
+    "education": "Medical Coding certification (CPC)",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–7 LPA",
+      "senior": "₹8–12 LPA",
+      "india": "₹2–12 LPA",
+      "global": "$40,000–$70,000"
+    },
+    "careerGrowth": "High due to global outsourcing",
+    "industryDemand": "Very high",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-based coding"],
+    "jobTitles": ["Medical Coder"],
+    "bestFor": ["Detail-focused individuals"],
+    "roadmap": {
+      "step1": "Get CPC certification",
+      "step2": "Work at hospitals or coding firms"
+    }
+  },
+
+  "Epidemiologist": {
+    "summary": "Epidemiologists study disease patterns, outbreaks, and public health risks to prevent future epidemics.",
+    "responsibilities": [
+      "Analyze health data",
+      "Investigate outbreaks",
+      "Conduct public health research"
+    ],
+    "dayInLife": ["Data analysis", "Interviewing affected individuals"],
+    "technicalSkills": ["Statistics", "Research methodology"],
+    "softSkills": ["Critical thinking", "Observation"],
+    "tools": ["R", "SPSS", "Statistical tools"],
+    "education": "Master’s in Public Health (MPH) or Epidemiology",
+    "salary": {
+      "entry": "₹4–7 LPA",
+      "mid": "₹8–15 LPA",
+      "senior": "₹18–25 LPA",
+      "india": "₹4–25 LPA",
+      "global": "$70,000–$120,000"
+    },
+    "careerGrowth": "Very high after pandemic",
+    "industryDemand": "Huge",
+    "difficulty": "High",
+    "futureTrends": ["Predictive disease modeling"],
+    "jobTitles": ["Epidemiologist", "Public Health Analyst"],
+    "bestFor": ["Researchers", "Data-driven thinkers"],
+    "roadmap": {
+      "step1": "Study biology & statistics",
+      "step2": "Complete MPH"
+    }
+  },
+
+  "Veterinarian": {
+    "summary": "Veterinarians diagnose, treat, and care for animals across clinics, farms, and wildlife centers.",
+    "responsibilities": [
+      "Treat sick animals",
+      "Perform surgeries",
+      "Guide pet owners on animal health"
+    ],
+    "dayInLife": ["Examinations", "Vaccinations"],
+    "technicalSkills": ["Animal biology", "Surgery"],
+    "softSkills": ["Compassion", "Patience"],
+    "tools": ["Medical equipment", "X-ray tools"],
+    "education": "Bachelor of Veterinary Science (BVSc)",
+    "salary": {
+      "entry": "₹3–6 LPA",
+      "mid": "₹7–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$70,000–$140,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Growing",
+    "difficulty": "High",
+    "futureTrends": ["Pet healthcare boom"],
+    "jobTitles": ["Veterinarian"],
+    "bestFor": ["Animal lovers"],
+    "roadmap": {
+      "step1": "Complete BVSc",
+      "step2": "Practice in clinics"
+    }
+  },
+
+  "Fitness Trainer": {
+    "summary": "Fitness Trainers help individuals achieve physical fitness goals through workouts, diet plans, and coaching.",
+    "responsibilities": [
+      "Conduct training sessions",
+      "Design fitness plans",
+      "Monitor client progress"
+    ],
+    "dayInLife": ["Workout supervision", "Fitness planning"],
+    "technicalSkills": ["Exercise science", "Workout programming"],
+    "softSkills": ["Motivation", "Communication"],
+    "tools": ["Gym equipment"],
+    "education": "Fitness certification (ACE, ISSA, K11)",
+    "salary": {
+      "entry": "₹1.5–3 LPA",
+      "mid": "₹4–7 LPA",
+      "senior": "₹8–15 LPA",
+      "india": "₹1.5–15 LPA",
+      "global": "$30,000–$70,000"
+    },
+    "careerGrowth": "High with fitness boom",
+    "industryDemand": "Very high",
+    "difficulty": "Low",
+    "futureTrends": ["Online fitness coaching"],
+    "jobTitles": ["Fitness Coach", "Personal Trainer"],
+    "bestFor": ["Health-conscious individuals"],
+    "roadmap": {
+      "step1": "Get certified",
+      "step2": "Start training clients"
+    }
+  },
+
+  "Yoga Instructor": {
+    "summary": "Yoga Instructors teach yoga techniques, breathing exercises, and mindfulness practices to improve physical and mental well-being.",
+    "responsibilities": [
+      "Conduct yoga sessions",
+      "Plan class routines",
+      "Teach mindfulness and breathing"
+    ],
+    "dayInLife": ["Yoga classes", "Guided meditation"],
+    "technicalSkills": ["Yoga knowledge", "Body alignment"],
+    "softSkills": ["Calmness", "Communication"],
+    "tools": ["Yoga mats"],
+    "education": "Yoga Teacher Training (YTT 200/500 hrs)",
+    "salary": {
+      "entry": "₹1–3 LPA",
+      "mid": "₹3–6 LPA",
+      "senior": "₹7–12 LPA",
+      "india": "₹1–12 LPA",
+      "global": "$25,000–$60,000"
+    },
+    "careerGrowth": "Strong with wellness trends",
+    "industryDemand": "High",
+    "difficulty": "Low",
+    "futureTrends": ["Virtual yoga classes"],
+    "jobTitles": ["Yoga Instructor"],
+    "bestFor": ["Calm and mindful individuals"],
+    "roadmap": {
+      "step1": "Complete YTT course",
+      "step2": "Start teaching sessions"
+    }
+  },
+
+  "Public Health Officer": {
+    "summary": "Public Health Officers design health policies, manage public health programs, and work to improve community health.",
+    "responsibilities": [
+      "Develop health initiatives",
+      "Monitor disease outbreaks",
+      "Guide public health policies"
+    ],
+    "dayInLife": ["Data analysis", "Community program planning"],
+    "technicalSkills": ["Epidemiology", "Health policy"],
+    "softSkills": ["Leadership", "Communication"],
+    "tools": ["Health data systems"],
+    "education": "Master of Public Health (MPH)",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹7–12 LPA",
+      "senior": "₹15–22 LPA",
+      "india": "₹4–22 LPA",
+      "global": "$60,000–$110,000"
+    },
+    "careerGrowth": "Very high",
+    "industryDemand": "Huge",
+    "difficulty": "High",
+    "futureTrends": ["Digital health monitoring"],
+    "jobTitles": ["Public Health Officer"],
+    "bestFor": ["Socially-driven individuals"],
+    "roadmap": {
+      "step1": "Complete MPH",
+      "step2": "Work in government/NGO"
+    }
+  },
+
+  "Forensic Scientist": {
+    "summary": "Forensic Scientists analyze physical evidence to support criminal investigations in law enforcement.",
+    "responsibilities": [
+      "Analyze DNA samples",
+      "Study crime scene evidence",
+      "Prepare forensic reports"
+    ],
+    "dayInLife": ["Lab analysis", "Crime scene investigation"],
+    "technicalSkills": ["DNA analysis", "Chemistry", "Toxicology"],
+    "softSkills": ["Critical thinking", "Accuracy"],
+    "tools": ["Microscopes", "Lab analysis tools"],
+    "education": "BSc/MSc in Forensic Science",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–18 LPA",
+      "india": "₹3–18 LPA",
+      "global": "$50,000–$90,000"
+    },
+    "careerGrowth": "High due to rising forensic relevance",
+    "industryDemand": "Strong",
+    "difficulty": "High",
+    "futureTrends": ["Digital forensics"],
+    "jobTitles": ["Forensic Analyst"],
+    "bestFor": ["Investigative thinkers"],
+    "roadmap": {
+      "step1": "Study forensic science",
+      "step2": "Train in labs"
+    }
+  },
+
+
+
+  
+  "Archaeologist": {
+    "summary": "Archaeologists study ancient human civilizations through excavation, artifacts, and historical research.",
+    "responsibilities": [
+      "Conduct excavations",
+      "Analyze artifacts",
+      "Document findings",
+      "Research ancient civilizations"
+    ],
+    "dayInLife": [
+      "Field excavation work",
+      "Lab analysis of findings"
+    ],
+    "technicalSkills": ["Excavation techniques", "Geology", "Carbon dating"],
+    "softSkills": ["Curiosity", "Patience", "Analytical thinking"],
+    "tools": ["Excavation tools", "GIS systems"],
+    "education": "BA/MA/PhD in Archaeology or History",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$40,000–$80,000"
+    },
+    "careerGrowth": "Moderate, research-focused",
+    "industryDemand": "Niche but stable",
+    "difficulty": "High",
+    "futureTrends": ["Digital archaeology", "Remote excavation tech"],
+    "jobTitles": ["Archaeologist", "Researcher"],
+    "bestFor": ["History lovers", "Curious minds"],
+    "roadmap": {
+      "step1": "Study archaeology/history",
+      "step2": "Join excavation internships",
+      "step3": "Specialize in ancient civilizations"
+    }
+    },
+
+  "Historian": {
+    "summary": "Historians research and interpret past events, societies, and cultures through documents, artifacts, and records.",
+    "responsibilities": [
+      "Analyze historical documents",
+      "Write research papers",
+      "Teach or lecture on history topics"
+    ],
+    "dayInLife": ["Research work", "Archive exploration"],
+    "technicalSkills": ["Historical research", "Archival management"],
+    "softSkills": ["Critical thinking", "Writing"],
+    "tools": ["Digital archives", "Library systems"],
+    "education": "BA/MA/PhD in History",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$40,000–$90,000"
+    },
+    "careerGrowth": "Academic-driven",
+    "industryDemand": "Moderate",
+    "difficulty": "Medium",
+    "futureTrends": ["Digital history preservation"],
+    "jobTitles": ["Historian", "History Professor"],
+    "bestFor": ["Analytical thinkers"],
+    "roadmap": {
+      "step1": "Study history",
+      "step2": "Choose specialization",
+      "step3": "Publish research"
+    }
+  },
+
+  "Museum Curator": {
+    "summary": "Museum Curators manage collections, exhibitions, and preservation of historical and artistic artifacts.",
+    "responsibilities": [
+      "Organize exhibitions",
+      "Preserve artifacts",
+      "Conduct research"
+    ],
+    "dayInLife": ["Artifact handling", "Exhibit planning"],
+    "technicalSkills": ["Preservation techniques", "Curation"],
+    "softSkills": ["Organization", "Communication"],
+    "tools": ["Collection databases"],
+    "education": "MA in Museum Studies or History",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–18 LPA",
+      "india": "₹3–18 LPA",
+      "global": "$40,000–$80,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "Niche",
+    "difficulty": "Medium",
+    "futureTrends": ["Virtual museums"],
+    "jobTitles": ["Curator"],
+    "bestFor": ["History/art lovers"],
+    "roadmap": {
+      "step1": "Study museum management",
+      "step2": "Intern at museums"
+    }
+  },
+
+  "Linguist": {
+    "summary": "Linguists study languages, their structure, evolution, and meaning across cultures.",
+    "responsibilities": [
+      "Analyze languages",
+      "Study phonetics and grammar",
+      "Conduct linguistic research"
+    ],
+    "dayInLife": ["Language analysis", "Field interviews"],
+    "technicalSkills": ["Phonetics", "Syntax", "Data analysis"],
+    "softSkills": ["Analytical reasoning"],
+    "tools": ["Linguistic software"],
+    "education": "BA/MA/PhD in Linguistics",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$50,000–$100,000"
+    },
+    "careerGrowth": "Strong with NLP and AI",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["AI language modeling"],
+    "jobTitles": ["Linguist", "Language Analyst"],
+    "bestFor": ["Language lovers"],
+    "roadmap": {
+      "step1": "Study linguistics",
+      "step2": "Specialize in phonetics/computation"
+    }
+  },
+
+  "Translator": {
+    "summary": "Translators convert written content from one language to another while preserving meaning and context.",
+    "responsibilities": [
+      "Translate documents",
+      "Maintain language accuracy",
+      "Review and refine translations"
+    ],
+    "dayInLife": ["Document translation", "Editing"],
+    "technicalSkills": ["Language proficiency"],
+    "softSkills": ["Attention to detail"],
+    "tools": ["CAT tools"],
+    "education": "Language degree or certification",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–7 LPA",
+      "senior": "₹8–15 LPA",
+      "india": "₹2–15 LPA",
+      "global": "$40,000–$90,000"
+    },
+    "careerGrowth": "Stable",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["AI-assisted translation"],
+    "jobTitles": ["Translator"],
+    "bestFor": ["Multilingual individuals"],
+    "roadmap": {
+      "step1": "Master two or more languages",
+      "step2": "Get translation certification"
+    }
+  },
+
+  "Event Manager": {
+    "summary": "Event Managers plan, organize, and execute corporate, social, and entertainment events.",
+    "responsibilities": [
+      "Plan events",
+      "Coordinate vendors",
+      "Manage budgets"
+    ],
+    "dayInLife": ["Venue visits", "Team coordination"],
+    "technicalSkills": ["Planning", "Budgeting"],
+    "softSkills": ["Leadership", "Negotiation"],
+    "tools": ["Event planning software"],
+    "education": "Event Management or Hospitality",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–8 LPA",
+      "senior": "₹10–20 LPA",
+      "india": "₹2–20 LPA",
+      "global": "$40,000–$80,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Huge",
+    "difficulty": "Medium",
+    "futureTrends": ["Virtual events"],
+    "jobTitles": ["Event Manager"],
+    "bestFor": ["Organized & outgoing individuals"],
+    "roadmap": {
+      "step1": "Study event management",
+      "step2": "Assist event agencies"
+    }
+  },
+
+  "Hospitality Manager": {
+    "summary": "Hospitality Managers oversee guest experiences, operations, and service standards in hotels and resorts.",
+    "responsibilities": [
+      "Manage hotel operations",
+      "Maintain guest satisfaction",
+      "Coordinate staff"
+    ],
+    "dayInLife": ["Guest handling", "Team supervision"],
+    "technicalSkills": ["Operations management"],
+    "softSkills": ["Communication", "Leadership"],
+    "tools": ["Hotel PMS"],
+    "education": "BHM (Hotel Management)",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–10 LPA",
+      "senior": "₹12–20 LPA",
+      "india": "₹3–20 LPA",
+      "global": "$45,000–$100,000"
+    },
+    "careerGrowth": "Strong",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["Smart hotels"],
+    "jobTitles": ["Hospitality Manager"],
+    "bestFor": ["People-friendly individuals"],
+    "roadmap": {
+      "step1": "Study hotel management",
+      "step2": "Intern at hotels"
+    }
+  },
+
+  "Hotel Operations Manager": {
+    "summary": "Hotel Operations Managers ensure smooth daily operations, staff management, guest services, and business performance.",
+    "responsibilities": [
+      "Supervise hotel departments",
+      "Ensure service quality",
+      "Manage budgets and reports"
+    ],
+    "dayInLife": ["Staff meetings", "Guest service checks"],
+    "technicalSkills": ["Operations management", "Finance basics"],
+    "softSkills": ["Communication", "Leadership"],
+    "tools": ["Hotel management systems"],
+    "education": "Hotel Management degree",
+    "salary": {
+      "entry": "₹3–5 LPA",
+      "mid": "₹6–12 LPA",
+      "senior": "₹15–25 LPA",
+      "india": "₹3–25 LPA",
+      "global": "$50,000–$100,000"
+    },
+    "careerGrowth": "Strong",
+    "industryDemand": "High",
+    "difficulty": "Medium",
+    "futureTrends": ["Automation of hotel processes"],
+    "jobTitles": ["Operations Manager"],
+    "bestFor": ["Organizers", "Leaders"],
+    "roadmap": {
+      "step1": "Study hotel management",
+      "step2": "Gain experience in various departments"
+    }
+  },
+
+  "Travel Consultant": {
+    "summary": "Travel Consultants help clients plan trips, book accommodations, and create personalized travel itineraries.",
+    "responsibilities": [
+      "Book flights & hotels",
+      "Plan travel packages",
+      "Advise on destinations"
+    ],
+    "dayInLife": ["Customer consultations", "Itinerary planning"],
+    "technicalSkills": ["Booking systems", "Travel knowledge"],
+    "softSkills": ["Communication", "Sales"],
+    "tools": ["GDS software"],
+    "education": "Travel & Tourism course",
+    "salary": {
+      "entry": "₹2–4 LPA",
+      "mid": "₹5–7 LPA",
+      "senior": "₹8–12 LPA",
+      "india": "₹2–12 LPA",
+      "global": "$35,000–$70,000"
+    },
+    "careerGrowth": "Moderate",
+    "industryDemand": "High",
+    "difficulty": "Low",
+    "futureTrends": ["AI travel planning"],
+    "jobTitles": ["Travel Consultant"],
+    "bestFor": ["Travel lovers"],
+    "roadmap": {
+      "step1": "Study tourism",
+      "step2": "Work at a travel agency"
+    }
+  },
+
+  "Airline Cabin Crew": {
+    "summary": "Cabin Crew members ensure passenger safety, comfort, and service quality during flights.",
+    "responsibilities": [
+      "Ensure passenger safety",
+      "Provide in-flight services",
+      "Handle emergencies"
+    ],
+    "dayInLife": ["Safety checks", "Passenger assistance"],
+    "technicalSkills": ["Emergency procedures"],
+    "softSkills": ["Communication", "Empathy", "Patience"],
+    "tools": ["Safety equipment"],
+    "education": "Cabin crew training program",
+    "salary": {
+      "entry": "₹4–6 LPA",
+      "mid": "₹8–12 LPA",
+      "senior": "₹15–20 LPA",
+      "india": "₹4–20 LPA",
+      "global": "$50,000–$100,000"
+    },
+    "careerGrowth": "High",
+    "industryDemand": "Very high",
+    "difficulty": "Medium",
+    "futureTrends": ["Premium in-flight services"],
+    "jobTitles": ["Air Hostess", "Flight Steward"],
+    "bestFor": ["Travel lovers", "People-friendly"],
+    "roadmap": {
+      "step1": "Enroll in cabin crew training",
+      "step2": "Apply to airlines"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

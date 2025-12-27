@@ -1,14 +1,18 @@
-import React from "react";
+import { useEffect, useState } from "react";
+import Loading from "./components/Loading";
 
-// MAIN PAGE
-import CareerGenAIPage from "./pages/CareerGenAIPage";
-// GLOBAL CSS (index.css auto-applies Tailwind + custom styles)
-import "./index.css";
+function App() {
+  const [loading, setLoading] = useState(true);
 
-export default function App() {
-  return (
-    <div className="min-h-screen">
-      <CareerGenAIPage />
+  useEffect(() => {
+    setTimeout(() => setLoading(false), 2500);
+  }, []);
+
+  return loading ? <Loading /> : (
+    <div>
+      {/* YOUR ACTUAL APP CONTENT / ROUTES HERE */}
     </div>
   );
 }
+
+export default App;
